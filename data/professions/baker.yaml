@@ -1,0 +1,66 @@
+# PROFESSION: Baker
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+
+id: baker
+route: vocational
+name:
+  en: Baker
+  nl: Bakker
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- bakker
+- pastry
+- banketbakker
+regulated_by: null
+regulation_source: "https://ondernemersplein.overheid.nl/wetten-en-regels/voedselveilig-werken/"
+summary:
+  en: "You don't need a diploma to work in this trade. Food hygiene is the business's job: KvK says a hygiene certificate is 'not mandatory' and HACCP is 'not person-specific'. Your employer makes sure you know the rules."
+  nl: "Je hebt geen diploma nodig om in dit vak te werken. Voedselhygiëne is de taak van het bedrijf: volgens de KvK is een hygiënecertificaat niet verplicht en is HACCP niet persoonsgebonden. Je werkgever zorgt dat je de regels kent."
+  ar: ""
+  ti: ""
+  so: ""
+language:
+  dutch_legal_minimum: null
+  legal_source: "https://ondernemersplein.overheid.nl/wetten-en-regels/voedselveilig-werken/"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: baker-hygiene
+  order: 1
+  text:
+    en: Learn the basics of the hygiene code (HACCP) at your workplace. Your employer must teach you the rules.
+    nl: Leer de basis van de hygiënecode (HACCP) op je werk. Je werkgever moet je de regels leren.
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://kvk.nl/en/rules-and-laws/food-safety-and-hygiene-all-about-haccp"
+  last_checked: '2026-11-30'
+  verified: true
+- id: baker-own
+  order: 2
+  text:
+    en: "Want your own shop or food business? Follow the steps for starting a business, and register with the NVWA (food safety authority)."
+    nl: "Wil je een eigen zaak? Volg de stappen voor een eigen bedrijf, en registreer je bij de NVWA."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - statushouder
+  source: "https://ondernemersplein.overheid.nl/wetten-en-regels/voedselveilig-werken/"
+  last_checked: '2026-11-30'
+  verified: true
+alternatives: []
+interim:
+- volunteer_food
+review_due: '2027-05-30'

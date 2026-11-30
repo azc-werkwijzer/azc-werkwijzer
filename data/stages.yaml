@@ -1,0 +1,103 @@
+# ASYLUM STAGES
+# The stage does not choose a route. It decides which steps and interim options a visitor sees.
+# paid_work / self_employed: true | false | with_twv | unknown
+# volunteering: true | false | with_declaration | unknown
+# Do not change the ids: the website and other files refer to them.
+
+- id: procedure_under_6m
+  label:
+    en: Asylum application less than 6 months ago
+    nl: Asielaanvraag minder dan 6 maanden geleden
+    ar: ""
+    ti: ""
+    so: ""
+  paid_work: false
+  volunteering: with_declaration
+  self_employed: false
+  note:
+    en: "You may not do paid work yet, apart from small jobs inside the azc (at most 25 hours a week and EUR 14 a week). You may volunteer from day one, if the organisation has a volunteer declaration (vrijwilligersverklaring) from UWV."
+    nl: "Je mag nog geen betaald werk doen, behalve kleine klusjes in het azc (maximaal 25 uur per week en 14 euro per week). Vrijwilligerswerk mag vanaf de eerste dag, als de organisatie een vrijwilligersverklaring van UWV heeft."
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-werken"
+  last_checked: '2026-11-28'
+  verified: true
+- id: procedure_6m_plus
+  label:
+    en: Asylum application 6 months ago or longer
+    nl: Asielaanvraag 6 maanden geleden of langer
+    ar: ""
+    ti: ""
+    so: ""
+  paid_work: with_twv
+  volunteering: with_declaration
+  self_employed: with_twv
+  note:
+    en: "You may do paid work, but your employer must first get a work permit (TWV) for you from UWV. UWV decides within 5 weeks. If you live in COA housing, you pay part of what you earn to COA."
+    nl: "Je mag betaald werk doen, maar je werkgever moet eerst een tewerkstellingsvergunning (TWV) voor je aanvragen bij UWV. UWV beslist binnen 5 weken. Woon je bij het COA, dan betaal je een deel van wat je verdient aan het COA."
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://www.uwv.nl/nl/werkvergunning/asielzoeker"
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: "Self-employed with a TWV: VNG (2025) says no, Rijksoverheid and UWV (2026) say yes. Ask COA."
+- id: procedure_no_work
+  label:
+    en: "Applied on or after 12 June 2026, and the IND says safe country, Dublin, or false information"
+    nl: "Aanvraag op of na 12 juni 2026, en de IND zegt veilig land, Dublin of onjuiste informatie"
+    ar: ""
+    ti: ""
+    so: ""
+  paid_work: false
+  volunteering: unknown
+  self_employed: false
+  note:
+    en: "Since 12 June 2026, people in this group may not do paid work, not even after 6 months. Whether you may volunteer is not yet confirmed. Ask COA."
+    nl: "Sinds 12 juni 2026 mogen mensen in deze groep geen betaald werk doen, ook niet na 6 maanden. Of vrijwilligerswerk mag, is nog niet bevestigd. Vraag het aan het COA."
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-werken"
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: Volunteering for this group is not stated. Ask COA.
+- id: statushouder
+  label:
+    en: I have an asylum residence permit
+    nl: Ik heb een verblijfsvergunning asiel
+    ar: ""
+    ti: ""
+    so: ""
+  paid_work: true
+  volunteering: true
+  self_employed: true
+  note:
+    en: "You may work, as an employee or self-employed. Your permit says 'arbeid vrij toegestaan, geen twv vereist'. You don't need a volunteer declaration."
+    nl: "Je mag werken, in loondienst of als zelfstandige. Op je vergunning staat 'arbeid vrij toegestaan, geen twv vereist'. Voor vrijwilligerswerk is geen verklaring nodig."
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-vrijwilligerswerk-doen"
+  last_checked: '2026-11-28'
+  verified: true
+- id: unknown
+  label:
+    en: "I don't know"
+    nl: Ik weet het niet
+    ar: ""
+    ti: ""
+    so: ""
+  paid_work: unknown
+  volunteering: unknown
+  self_employed: unknown
+  note:
+    en: "We can't tell which work rules apply to you. Ask COA or VluchtelingenWerk. Below you see all steps, each marked with who it is for."
+    nl: "We kunnen niet zien welke regels voor jou gelden. Vraag het aan het COA of VluchtelingenWerk. Hieronder zie je alle stappen, met bij elke stap voor wie die geldt."
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-werken"
+  last_checked: '2026-11-28'
+  verified: true

@@ -1,0 +1,57 @@
+# PROFESSION: Retail
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+
+id: retail
+route: unregulated
+name:
+  en: Retail
+  nl: Winkel en verkoop
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- shop assistant
+- sales
+- cashier
+- verkoper
+- winkelmedewerker
+- kassa
+regulated_by: null
+regulation_source: "https://wetten.overheid.nl/BWBR0023396"
+summary:
+  en: "Retail is not a regulated profession, so you need no permission or recognition. Employers look at your experience and how well you can help customers."
+  nl: "Winkelwerk is geen gereglementeerd beroep, dus je hebt geen toestemming of erkenning nodig. Werkgevers kijken naar je ervaring en hoe goed je klanten kunt helpen."
+  ar: ""
+  ti: ""
+  so: ""
+language:
+  dutch_legal_minimum: null
+  legal_source: "https://wetten.overheid.nl/BWBR0023396"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: retail-dutch
+  order: 1
+  text:
+    en: "Customer contact is usually in Dutch, so basic Dutch helps you get hired."
+    nl: "Klantcontact is meestal in het Nederlands, dus basiskennis Nederlands helpt bij het vinden van werk."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: ""
+  last_checked: '2026-11-30'
+  verified: false
+  verify_note: "Practical advice, not from an official source."
+alternatives: []
+interim:
+- volunteer_clothing_bank
+review_due: '2027-05-30'

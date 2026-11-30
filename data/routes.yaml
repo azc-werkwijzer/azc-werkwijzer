@@ -1,0 +1,456 @@
+# ROUTES
+# Four yes/no questions sort every visitor into one of these five routes.
+# The route's steps are shown first; profession steps are added on top.
+# stages: [all] or a list of stage ids from stages.yaml. Steps for other stages go under "Later".
+# Do not change the route ids.
+
+- id: self_employed
+  name:
+    en: Starting your own business
+    nl: Een eigen bedrijf starten
+    ar: ""
+    ti: ""
+    so: ""
+  summary:
+    en: "For most trades you need no diploma to run your own business. What matters is your residence status: with a residence permit you can start right away."
+    nl: "Voor de meeste vakken heb je geen diploma nodig voor een eigen bedrijf. Wat telt is je verblijfsstatus: met een verblijfsvergunning kun je meteen beginnen."
+    ar: ""
+    ti: ""
+    so: ""
+  steps:
+  - id: prepare
+    order: 1
+    text:
+      en: "Use the waiting time: write a business plan, learn Dutch, and look for a programme for newcomer entrepreneurs, such as Qredits."
+      nl: "Gebruik de wachttijd: schrijf een ondernemingsplan, leer Nederlands en zoek een programma voor nieuwkomers die willen ondernemen, zoals Qredits."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    contact: qredits
+    source: "https://www.kvk.nl/en/starting/how-to-start-your-own-business-as-a-statushouder/"
+    last_checked: '2026-11-28'
+    verified: true
+  - id: twv-clients
+    order: 2
+    text:
+      en: "While your asylum application is running, you may only work as self-employed after 6 months, and every client must apply for a work permit (TWV) for you. For a shop or webshop with many customers, this doesn't work in practice."
+      nl: "Zolang je asielaanvraag loopt, mag je pas na 6 maanden als zelfstandige werken, en elke opdrachtgever moet een tewerkstellingsvergunning (TWV) voor je aanvragen. Voor een winkel of webshop met veel klanten werkt dat in de praktijk niet."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - procedure_6m_plus
+    contact: uwv
+    source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-werken"
+    last_checked: '2026-11-28'
+    verified: false
+    verify_note: "VNG (2025) says asylum seekers without a permit may not be self-employed at all. Rijksoverheid and UWV (2026) say they may, with a TWV. Ask COA."
+  - id: brp
+    order: 3
+    text:
+      en: Register at your address with the municipality (BRP). You get a BSN automatically. Then apply for DigiD.
+      nl: Schrijf je in op je adres bij de gemeente (BRP). Je krijgt dan automatisch een BSN. Vraag daarna DigiD aan.
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - statushouder
+    source: "https://www.kvk.nl/en/starting/how-to-start-your-own-business-as-a-statushouder/"
+    last_checked: '2026-11-28'
+    verified: true
+  - id: business-address
+    order: 4
+    text:
+      en: "Arrange a business address. Living in a COA location or with a host family? Ask them for permission first. You can't run a shop from a home address."
+      nl: Regel een bedrijfsadres. Woon je op een COA-locatie of bij een gastgezin? Vraag dan eerst toestemming. Een winkel kan niet vanuit een woonadres.
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - statushouder
+    source: "https://www.kvk.nl/en/starting/how-to-start-your-own-business-as-a-statushouder/"
+    last_checked: '2026-11-28'
+    verified: true
+  - id: kvk
+    order: 5
+    text:
+      en: "Register with KvK online, usually as an eenmanszaak (sole trader: you are personally liable). Go to the KvK appointment to get your KvK number. Your VAT number follows within about 2 weeks."
+      nl: "Schrijf je online in bij de KvK, meestal als eenmanszaak (je bent zelf aansprakelijk). Ga naar de afspraak bij de KvK voor je KvK-nummer. Je btw-nummer volgt binnen ongeveer 2 weken."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - statushouder
+    contact: kvk
+    source: "https://www.kvk.nl/en/starting/how-to-start-your-own-business-as-a-statushouder/"
+    last_checked: '2026-11-28'
+    verified: false
+    verify_note: KvK registration fee is not stated on that page.
+  - id: rules
+    order: 6
+    text:
+      en: "Check the rules for your trade on business.gov.nl, the government's English website for entrepreneurs."
+      nl: Bekijk de regels voor jouw vak op ondernemersplein.nl (of business.gov.nl in het Engels).
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    link: "https://business.gov.nl"
+    source: "https://business.gov.nl/regulations/professional-qualifications/"
+    last_checked: '2026-11-28'
+    verified: true
+- id: no_diploma
+  name:
+    en: "No diploma, or diploma lost"
+    nl: "Geen diploma, of diploma kwijt"
+    ar: ""
+    ti: ""
+    so: ""
+  summary:
+    en: "Even without your diploma you can get your education level assessed. IDW can give refugees who can't safely get their documents an 'Indicatie Onderwijsniveau': an estimate of their level."
+    nl: "Ook zonder diploma kun je je opleidingsniveau laten inschatten. IDW kan vluchtelingen die hun documenten niet veilig kunnen krijgen een 'Indicatie Onderwijsniveau' geven."
+    ar: ""
+    ti: ""
+    so: ""
+  steps:
+  - id: idw-indication
+    order: 1
+    text:
+      en: "Apply to IDW for an Indicatie Onderwijsniveau and explain that you can't safely get your documents. If you finished at least 1 year of study, an opleidingswaardering (course evaluation) is also possible."
+      nl: "Vraag bij IDW een Indicatie Onderwijsniveau aan en leg uit dat je je documenten niet veilig kunt krijgen. Heb je minstens 1 jaar gestudeerd, dan kan ook een opleidingswaardering."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    contact: idw
+    cost: &id001
+      amount_eur: 148.83
+      note:
+        en: Per diploma. Free once if you have a letter from DUO about inburgering (you get this after your residence permit).
+        nl: Per diploma. Eén keer gratis als je een brief van DUO over inburgering hebt (die krijg je na je verblijfsvergunning).
+        ar: ""
+        ti: ""
+        so: ""
+    source: "https://www.nuffic.nl/en/studeren-en-werken-in-nederland/diplomawaardering/credential-evaluation-for-refugees"
+    last_checked: '2026-11-28'
+    verified: false
+    verify_note: Whether people still in the asylum procedure can apply is not stated. Ask COA.
+  - id: gather-proof
+    order: 2
+    text:
+      en: "Collect whatever proof you still have: photos of diplomas, transcripts, letters from employers, certificates, and your work history in date order."
+      nl: "Verzamel al het bewijs dat je nog hebt: foto's van diploma's, cijferlijsten, brieven van werkgevers, certificaten en je werkgeschiedenis op datum."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    source: "https://idw.nl/en/to-work/"
+    last_checked: '2026-11-28'
+    verified: false
+    verify_note: "Practical advice, not from an official source."
+  - id: ask-authority
+    order: 3
+    text:
+      en: "Is your profession regulated (for example doctor, dentist, nurse or teacher)? Ask that authority whether they accept the IDW indication."
+      nl: "Is je beroep gereglementeerd (bijvoorbeeld arts, tandarts, verpleegkundige of leraar)? Vraag die instantie of ze de indicatie van IDW accepteren."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    source: "https://idw.nl/en/to-work/"
+    last_checked: '2026-11-30'
+    verified: false
+    verify_note: Whether BIG or DUO accept the IDW indication is not confirmed.
+  - id: experience
+    order: 4
+    text:
+      en: "For professions that are not regulated, you don't need permission to work. The employer decides, so your experience and skills count."
+      nl: "Voor beroepen die niet gereglementeerd zijn, heb je geen toestemming nodig. De werkgever beslist, dus je ervaring en vaardigheden tellen."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    source: "https://business.gov.nl/regulations/professional-qualifications/"
+    last_checked: '2026-11-28'
+    verified: true
+- id: regulated
+  name:
+    en: Regulated profession
+    nl: Gereglementeerd beroep
+    ar: ""
+    ti: ""
+    so: ""
+  summary:
+    en: "Your profession is protected in the Netherlands. You may only work in it after official recognition by the authority for your profession, such as BIG for health care or DUO for teaching."
+    nl: "Je beroep is beschermd in Nederland. Je mag het pas uitoefenen na erkenning door de instantie voor jouw beroep, zoals BIG voor de zorg of DUO voor het onderwijs."
+    ar: ""
+    ti: ""
+    so: ""
+  steps:
+  - id: check-regulated
+    order: 1
+    text: &id002
+      en: "Check whether your profession is regulated in the Netherlands. Look in the Dutch list of regulated professions and in the EU database. The Dutch list is not complete (teachers are missing), so check both."
+      nl: "Controleer of je beroep in Nederland gereglementeerd is. Kijk in de Nederlandse lijst van gereglementeerde beroepen en in de EU-database. De Nederlandse lijst is niet compleet (leraren ontbreken), dus kijk in allebei."
+      ar: ""
+      ti: ""
+      so: ""
+    stages: &id003
+    - all
+    link: "https://ec.europa.eu/growth/tools-databases/regprof/index.cfm?action=homepage"
+    links: &id004
+    - "https://wetten.overheid.nl/BWBR0023396"
+    - "https://ec.europa.eu/growth/tools-databases/regprof/index.cfm?action=homepage"
+    source: "https://wetten.overheid.nl/BWBR0023396"
+    last_checked: '2026-11-30'
+    verified: true
+  - id: dutch
+    order: 2
+    text:
+      en: "Start learning Dutch now: it takes the longest. For example, BIG asks Dutch B2 for nurses and B2+ for dentists, and DUO asks B2 for primary school teachers."
+      nl: "Begin nu met Nederlands leren: dat duurt het langst. BIG vraagt bijvoorbeeld B2 voor verpleegkundigen en B2+ voor tandartsen, en DUO vraagt B2 voor leraren in het basisonderwijs."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    links:
+    - "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+    - "https://duo.nl/particulier/buitenlands-diploma-in-nederland/werken-als-leraar.jsp"
+    source: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+    last_checked: '2026-11-30'
+    verified: true
+  - id: idw
+    order: 3
+    text:
+      en: "An IDW diploma evaluation can support your application. DUO, for example, accepts it as supporting evidence."
+      nl: Een diplomawaardering van IDW kan je aanvraag ondersteunen. DUO accepteert die bijvoorbeeld als extra bewijs.
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    contact: idw
+    cost: *id001
+    source: "https://idw.nl/en/to-work/"
+    last_checked: '2026-11-28'
+    verified: false
+    verify_note: Whether people still in the asylum procedure can apply is not stated. Ask COA.
+  - id: translate
+    order: 4
+    text:
+      en: "Documents that are not in Dutch, English, German or French need a sworn translator (beëdigd vertaler)."
+      nl: "Documenten die niet in het Nederlands, Engels, Duits of Frans zijn, moeten worden vertaald door een beëdigd vertaler."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    source: "https://idw.nl/en/to-work/"
+    last_checked: '2026-11-28'
+    verified: true
+  - id: apply
+    order: 5
+    text:
+      en: "Apply to the authority for your profession. Applying online usually needs DigiD, and DigiD needs a BSN."
+      nl: "Vraag erkenning aan bij de instantie voor jouw beroep. Online aanvragen gaat meestal met DigiD, en daarvoor heb je een BSN nodig."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - statushouder
+    source: "https://business.gov.nl/regulations/registering-as-healthcare-professional/"
+    last_checked: '2026-11-28'
+    verified: false
+    verify_note: Whether people still in the asylum procedure can apply to BIG or DUO is unknown. Ask COA.
+  - id: internship
+    order: 6
+    text:
+      en: "Look for an internship (stage) in your field. With an internship agreement (BPVO or stageovereenkomst) you don't need a work permit once your asylum application is with the IND."
+      nl: Zoek een stage in je vakgebied. Met een stageovereenkomst (of BPVO) heb je geen werkvergunning nodig zodra je asielaanvraag bij de IND ligt.
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - procedure_under_6m
+    - procedure_6m_plus
+    - statushouder
+    source: "https://www.uwv.nl/nl/werkvergunning/asielzoeker"
+    last_checked: '2026-11-28'
+    verified: true
+- id: vocational
+  name:
+    en: Vocational or trade profession
+    nl: Vakberoep (mbo)
+    ar: ""
+    ti: ""
+    so: ""
+  summary:
+    en: "Your trade is not protected by law, so you don't need permission to work in it. But employers want to know your level, so a Dutch evaluation of your diploma helps."
+    nl: "Je vak is niet wettelijk beschermd, dus je hebt geen toestemming nodig. Maar werkgevers willen je niveau weten, dus een Nederlandse waardering van je diploma helpt."
+    ar: ""
+    ti: ""
+    so: ""
+  steps:
+  - id: idw
+    order: 1
+    text:
+      en: Get your diploma evaluated at mbo level by IDW. SBB handles vocational diplomas.
+      nl: "Laat je diploma op mbo-niveau waarderen door IDW. SBB doet de beroepsdiploma's."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    contact: idw
+    cost: *id001
+    source: "https://www.s-bb.nl/bedrijven/diplomawaardering"
+    last_checked: '2026-11-28'
+    verified: false
+    verify_note: Whether people still in the asylum procedure can apply is not stated. Ask COA.
+  - id: translate
+    order: 2
+    text:
+      en: "Documents that are not in Dutch, English, German or French need a sworn translator (beëdigd vertaler)."
+      nl: "Documenten die niet in het Nederlands, Engels, Duits of Frans zijn, moeten worden vertaald door een beëdigd vertaler."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    source: "https://idw.nl/en/to-work/"
+    last_checked: '2026-11-28'
+    verified: true
+  - id: dutch
+    order: 3
+    text:
+      en: "Learn the Dutch words for your trade. You don't need to be fluent, but most workplaces speak Dutch."
+      nl: "Leer de Nederlandse woorden van je vak. Je hoeft het niet vloeiend te spreken, maar op de meeste werkplekken wordt Nederlands gesproken."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    source: ""
+    last_checked: '2026-11-30'
+    verified: false
+    verify_note: "Practical advice, not from an official source."
+  - id: bbl
+    order: 4
+    text:
+      en: "Look for a work-learn job (BBL) or an internship. With an internship agreement (BPVO or stageovereenkomst) you don't need a work permit once your asylum application is with the IND."
+      nl: Zoek een leerwerkbaan (BBL) of een stage. Met een stageovereenkomst (of BPVO) heb je geen werkvergunning nodig zodra je asielaanvraag bij de IND ligt.
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - procedure_under_6m
+    - procedure_6m_plus
+    - statushouder
+    source: "https://www.uwv.nl/nl/werkvergunning/asielzoeker"
+    last_checked: '2026-11-28'
+    verified: true
+  - id: mbo-fees
+    order: 5
+    text:
+      en: "Want to study at mbo? If you are 18 to 29, have a W or W2 document and can't pay, you can ask DUO to waive the mbo tuition fee (bol). You must apply yourself. Deadline for 2026–2027: 31 July 2027."
+      nl: "Wil je naar het mbo? Ben je 18 tot 30 jaar, heb je een W- of W2-document en kun je het lesgeld niet betalen, dan kun je DUO vragen om vrijstelling (bol). Je moet dit zelf aanvragen. Uiterste datum voor 2026–2027: 31 juli 2027."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - procedure_under_6m
+    - procedure_6m_plus
+    - procedure_no_work
+    source: "https://duo.nl/particulier/lesgeld/asielzoeker-en-lesgeld.jsp"
+    last_checked: '2026-11-28'
+    verified: true
+- id: unregulated
+  name:
+    en: Profession that is not regulated
+    nl: Beroep dat niet gereglementeerd is
+    ar: ""
+    ti: ""
+    so: ""
+  summary:
+    en: "Your profession is not protected, so you don't need permission to work in it. The employer decides. A diploma evaluation and a network help most."
+    nl: "Je beroep is niet beschermd, dus je hebt geen toestemming nodig. De werkgever beslist. Een diplomawaardering en een netwerk helpen het meest."
+    ar: ""
+    ti: ""
+    so: ""
+  steps:
+  - id: check-regulated
+    order: 1
+    text: *id002
+    stages: *id003
+    link: "https://ec.europa.eu/growth/tools-databases/regprof/index.cfm?action=homepage"
+    links: *id004
+    source: "https://wetten.overheid.nl/BWBR0023396"
+    last_checked: '2026-11-30'
+    verified: true
+  - id: idw
+    order: 2
+    text:
+      en: "Get your diploma evaluated by IDW. The result is advice for employers, not a legal decision, but it helps them understand your level. It takes 6 weeks to 4 months."
+      nl: "Laat je diploma waarderen door IDW. Dat is een advies voor werkgevers, geen juridische beslissing, maar het helpt hen je niveau te begrijpen. Het duurt 6 weken tot 4 maanden."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    contact: idw
+    cost: *id001
+    source: "https://www.nederlandwereldwijd.nl/buitenlands-diploma-in-nederland/diplomawaardering-werk"
+    last_checked: '2026-11-28'
+    verified: false
+    verify_note: Whether people still in the asylum procedure can apply is not stated. Ask COA.
+  - id: translate
+    order: 3
+    text:
+      en: "Documents that are not in Dutch, English, German or French need a sworn translator (beëdigd vertaler)."
+      nl: "Documenten die niet in het Nederlands, Engels, Duits of Frans zijn, moeten worden vertaald door een beëdigd vertaler."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    source: "https://idw.nl/en/to-work/"
+    last_checked: '2026-11-28'
+    verified: true
+  - id: network
+    order: 4
+    text:
+      en: "Join a programme that connects refugees with employers, such as Refugee Talent Hub. UNHCR lists more organisations."
+      nl: "Doe mee met een programma dat vluchtelingen en werkgevers verbindt, zoals Refugee Talent Hub. UNHCR noemt meer organisaties."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    contact: refugee_talent_hub
+    link: "https://help.unhcr.org/netherlands/where-to-seek-help/employment"
+    source: "https://help.unhcr.org/netherlands/where-to-seek-help/employment"
+    last_checked: '2026-11-28'
+    verified: false
+    verify_note: "UNHCR lists these for people with a residence permit. Whether they accept people in the procedure: check per organisation."
+  - id: twv
+    order: 5
+    text:
+      en: An employer can hire you once they get a work permit (TWV) for you from UWV. The pay must be at market rate.
+      nl: Een werkgever kan je aannemen als die een tewerkstellingsvergunning (TWV) voor je krijgt van UWV. Het loon moet marktconform zijn.
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - procedure_6m_plus
+    contact: uwv
+    source: "https://www.uwv.nl/nl/werkvergunning/asielzoeker"
+    last_checked: '2026-11-28'
+    verified: true
