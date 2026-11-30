@@ -1,0 +1,63 @@
+# PROFESSION: Cleaner
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+# Steps for one job in a group start with its name ("Beauticians: ...").
+
+id: cleaner
+route: unregulated
+name:
+  en: "Cleaner: homes, offices, industrial"
+  nl: "Schoonmaker: huizen, kantoren, industrie"
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- cleaner
+- cleaning
+- schoonmaker
+- schoonmaak
+- schoonmaakster
+- housekeeping
+- huishoudelijke hulp
+- office cleaning
+- industrial cleaning
+- window cleaner
+- glazenwasser
+regulated_by: null
+regulation_source: "https://wetten.overheid.nl/BWBR0023396"
+summary:
+  en: "Cleaning work is open to anyone. You don't need a diploma or recognition to work as a cleaner."
+  nl: Schoonmaakwerk is voor iedereen open. Je hebt geen diploma of erkenning nodig om als schoonmaker te werken.
+  ar: ""
+  ti: ""
+  so: ""
+regulation_note: "Not yet confirmed with an official source: KvK's page on starting a cleaning business could not be read on 30 Nov 2026."
+language:
+  dutch_legal_minimum: null
+  legal_source: "https://wetten.overheid.nl/BWBR0023396"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: cleaner-vca
+  order: 1
+  text:
+    en: "Industrial cleaning: employers often ask for a VCA safety certificate."
+    nl: "Industriële schoonmaak: werkgevers vragen vaak om een VCA-veiligheidscertificaat."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: ""
+  last_checked: '2026-11-30'
+  verified: false
+  verify_note: "Practical advice, not from an official source."
+alternatives: []
+interim: []
+review_due: '2027-05-30'
