@@ -1,0 +1,150 @@
+# PROFESSION GROUP: BIG health professions (doctor, dentist, psychologist and others)
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+# Steps for one profession start with its name ("Doctors and dentists: ...").
+
+id: big_health
+route: regulated
+name:
+  en: "Doctor, dentist, psychologist and other BIG health professions"
+  nl: "Arts, tandarts, psycholoog en andere BIG-beroepen"
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- doctor
+- physician
+- GP
+- arts
+- huisarts
+- dokter
+- dentist
+- dental surgeon
+- tandarts
+- psychologist
+- psycholoog
+- health psychologist
+- GZ-psycholoog
+- gezondheidszorgpsycholoog
+- psychotherapist
+- psychotherapeut
+- pharmacist
+- apotheker
+- physiotherapist
+- fysiotherapeut
+- midwife
+- verloskundige
+regulated_by: big
+regulation_source: "https://ondernemersplein.overheid.nl/wetten-en-regels/inschrijven-in-het-big-register/"
+summary:
+  en: "Eleven health professions are protected in the Netherlands, including doctor (arts), dentist (tandarts), health psychologist (gezondheidszorgpsycholoog) and psychotherapist. You may only use these titles once you are in the BIG register. With a diploma from outside Europe you need a Certificate of Professional Competence. For dentists this takes 6 to 18 months on average."
+  nl: "Elf zorgberoepen zijn beschermd in Nederland, waaronder arts, tandarts, gezondheidszorgpsycholoog en psychotherapeut. Je mag deze titels pas gebruiken als je in het BIG-register staat. Met een diploma van buiten Europa heb je een verklaring van vakbekwaamheid nodig. Voor tandartsen duurt dat gemiddeld 6 tot 18 maanden."
+  ar: ""
+  ti: ""
+  so: ""
+language:
+  dutch_legal_minimum: "B2+ for dentists; other professions: see BIG's language page"
+  legal_source: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: big-wizard
+  order: 1
+  text:
+    en: "Use the BIG advice wizard to find the procedure for your profession, and sign up for a BIG information meeting."
+    nl: "Gebruik de BIG-advieswijzer om de procedure voor jouw beroep te vinden, en meld je aan voor een informatiebijeenkomst van BIG."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  contact: big
+  link: "https://advieswijzer.bigregister.nl/en"
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence"
+  last_checked: '2026-11-30'
+  verified: true
+- id: big-psychologist
+  order: 2
+  text:
+    en: "Psychologists: only 'gezondheidszorgpsycholoog' (health psychologist) and 'psychotherapeut' are BIG titles. Other psychologists are not in the BIG register, so for other psychology jobs there is no BIG procedure and the employer decides."
+    nl: "Psychologen: alleen 'gezondheidszorgpsycholoog' en 'psychotherapeut' zijn BIG-titels. Andere psychologen staan niet in het BIG-register, dus voor ander psychologenwerk is er geen BIG-procedure en beslist de werkgever."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://ondernemersplein.overheid.nl/wetten-en-regels/inschrijven-in-het-big-register/"
+  last_checked: '2026-11-30'
+  verified: false
+  verify_note: "Not on the BIG list, but whether the title 'psycholoog' is protected in another way is not confirmed."
+- id: big-language
+  order: 3
+  text:
+    en: "Learn Dutch and get an exam certificate from a provider on BIG's list. The level depends on your profession: dentists need B2+ in all four skills. Check BIG's language page for yours. Dentists also prove they can read English at B2."
+    nl: "Leer Nederlands en haal een examencertificaat bij een aanbieder op de lijst van BIG. Het niveau hangt af van je beroep: tandartsen hebben B2+ nodig in alle vier de vaardigheden. Kijk op de taalpagina van BIG voor jouw beroep. Tandartsen laten ook zien dat ze Engels kunnen lezen op B2."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  link: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+  cost:
+    amount_eur: 145
+    note:
+      en: "Dentists: English reading test at Radboud in'to Languages"
+      nl: "Tandartsen: Engelse leestoets bij Radboud in'to Languages"
+      ar: ""
+      ti: ""
+      so: ""
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence"
+  last_checked: '2026-11-28'
+  verified: true
+- id: big-apply
+  order: 4
+  text:
+    en: "Collect your documents (diploma, course list, proof that you were allowed to work in your profession, sworn translations) and apply online via mijn.bigregister.nl."
+    nl: "Verzamel je documenten (diploma, vakkenlijst, bewijs dat je je beroep mocht uitoefenen, beëdigde vertalingen) en vraag online aan via mijn.bigregister.nl."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - statushouder
+  contact: big
+  cost:
+    amount_eur: 0
+    note:
+      en: "Free now, EUR 102.86 from 1 January 2027"
+      nl: "Nu gratis, 102,86 euro vanaf 1 januari 2027"
+      ar: ""
+      ti: ""
+      so: ""
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/processing-time-and-costs"
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: "Applying online needs DigiD, so a BSN. Whether people still in the asylum procedure can apply is unknown. Ask COA or BIG."
+- id: big-bi-test
+  order: 5
+  text:
+    en: "Doctors and dentists: pass the AKV test, then the professional test (BI-toets): a written part and a skills test. Dentists take it at ACTA Amsterdam and get one attempt. Fees for next year: doctors EUR 5,371.50, dentists EUR 2,733.25. On 30 November 2026 BIG said the BI-test for doctors is full for this year, with no new date yet."
+    nl: "Artsen en tandartsen: haal de AKV-toets en daarna de beroepsinhoudelijke toets (BI-toets): een schriftelijk deel en een vaardigheidstoets. Tandartsen doen die bij ACTA in Amsterdam en hebben één poging. Kosten voor volgend jaar: artsen 5.371,50 euro, tandartsen 2.733,25 euro. Op 30 november 2026 meldde BIG dat de BI-toets voor artsen dit jaar vol is, zonder nieuwe datum."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - statushouder
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/tests"
+  last_checked: '2026-11-30'
+  verified: false
+  verify_note: "BIG says these fees are for next year's exams and may change. Another BIG page shows EUR 1,500 for dentists. The AKV test costs EUR 530."
+alternatives:
+- dental_assistant
+interim:
+- volunteer_health
+- volunteer_interpreting
+review_due: '2026-12-31'

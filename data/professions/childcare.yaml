@@ -1,0 +1,120 @@
+# PROFESSION: Childcare
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+# Steps for one job in a group start with its name ("Beauticians: ...").
+
+id: childcare
+route: vocational
+name:
+  en: "Childcare: babies and toddlers, before and after school (BSO)"
+  nl: "Kinderopvang: baby's en peuters, voor- en naschoolse opvang (BSO)"
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- childcare
+- kinderopvang
+- pedagogisch medewerker
+- daycare
+- dagopvang
+- nursery
+- crèche
+- peuteropvang
+- BSO
+- VSO
+- buitenschoolse opvang
+- naschoolse opvang
+- nanny
+regulated_by: null
+regulation_source: "https://www.kinderopvang-werkt.nl/sites/fcb_kinderopvang/files/2020-10/kwalificatie-eis_pedagogisch_medewerker.pdf"
+summary:
+  en: "To work as a childcare worker (pedagogisch medewerker) you need a diploma that qualifies under the childcare collective agreement, a set level of Dutch, and a certificate of good conduct (VOG)."
+  nl: "Om als pedagogisch medewerker te werken heb je een diploma nodig dat volgens de cao Kinderopvang kwalificeert, een vastgesteld niveau Nederlands en een verklaring omtrent gedrag (VOG)."
+  ar: ""
+  ti: ""
+  so: ""
+language:
+  dutch_legal_minimum: "3F/B2 (daycare), 2F/B1 (BSO)"
+  legal_source: "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/kinderopvang/taaleis-kinderopvang"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: cc-diploma
+  order: 1
+  text:
+    en: "Check whether your diploma qualifies. A foreign diploma counts if a certified IDW letter or a DUO statement shows it is equivalent to a qualifying Dutch diploma, such as mbo level 3 or 4 Pedagogisch medewerker kinderopvang, or pabo."
+    nl: "Kijk of je diploma kwalificeert. Een buitenlands diploma telt als een gewaarmerkte brief van IDW of een verklaring van DUO laat zien dat het gelijkwaardig is aan een kwalificerend Nederlands diploma, zoals mbo niveau 3 of 4 Pedagogisch medewerker kinderopvang, of de pabo."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  contact: idw
+  source: "https://www.kinderopvang-werkt.nl/sites/fcb_kinderopvang/files/2020-10/kwalificatie-eis_pedagogisch_medewerker.pdf"
+  last_checked: '2026-11-30'
+  verified: false
+  verify_note: Based on the CAO Kinderopvang 2020–2021 text. The current CAO has not been checked.
+- id: cc-language
+  order: 2
+  text:
+    en: "Learn Dutch. In daycare (babies and toddlers) you need level 3F or B2 for speaking, conversation and listening. In BSO you need 2F or B1. With a foreign diploma you need separate proof of your Dutch."
+    nl: "Leer Nederlands. In de dagopvang (baby's en peuters) heb je niveau 3F of B2 nodig voor spreken, gesprekken voeren en luisteren. Op de BSO is dat 2F of B1. Met een buitenlands diploma heb je een apart bewijs van je Nederlands nodig."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/kinderopvang/taaleis-kinderopvang"
+  last_checked: '2026-11-30'
+  verified: true
+- id: cc-babies
+  order: 3
+  text:
+    en: Working with babies requires extra training (babyscholing) of at least 20 hours.
+    nl: "Werken met baby's vraagt extra scholing (babyscholing) van minstens 20 uur."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/kinderopvang/opleiding-en-ondersteuning-medewerkers-kinderopvang"
+  last_checked: '2026-11-30'
+  verified: true
+- id: cc-vog
+  order: 4
+  text:
+    en: "Everyone who works where children are cared for must register in the Personenregister Kinderopvang. For that you need a VOG (certificate of good conduct), no older than 2 months."
+    nl: "Iedereen die werkt waar kinderen worden opgevangen, moet zich inschrijven in het Personenregister Kinderopvang. Daarvoor heb je een VOG nodig die niet ouder is dan 2 maanden."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://ondernemersplein.overheid.nl/bedrijf-starten/startsituaties/starten-met-een-kinderopvang/"
+  last_checked: '2026-11-30'
+  verified: true
+- id: cc-trainee
+  order: 5
+  text:
+    en: You can start as a trainee through a work-learn route (BBL) towards a qualifying diploma. The language requirement does not apply to trainees and interns.
+    nl: Je kunt beginnen als medewerker in opleiding via een leerwerktraject (BBL) naar een kwalificerend diploma. De taaleis geldt niet voor medewerkers in opleiding en stagiairs.
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - procedure_under_6m
+  - procedure_6m_plus
+  - statushouder
+  source: "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/kinderopvang/taaleis-kinderopvang"
+  last_checked: '2026-11-30'
+  verified: true
+alternatives: []
+interim:
+- volunteer_homework_help
+review_due: '2027-05-30'

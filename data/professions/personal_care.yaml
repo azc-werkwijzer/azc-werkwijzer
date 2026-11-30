@@ -1,0 +1,82 @@
+# PROFESSION: Personal care
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+# Steps for one job in a group start with its name ("Beauticians: ...").
+
+id: personal_care
+route: vocational
+name:
+  en: "Personal care: hairdresser, beautician, nail technician"
+  nl: "Persoonlijke verzorging: kapper, schoonheidsspecialist, nagelstylist"
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- hairdresser
+- barber
+- kapper
+- barbier
+- beautician
+- schoonheidsspecialist
+- beauty
+- salon
+- schoonheidssalon
+- nail technician
+- nagelstylist
+- nails
+- nagels
+- make-up
+- visagist
+regulated_by: null
+regulation_source: "https://www.kvk.nl/starten/voor-jezelf-beginnen-als-kapper-doe-je-zo/"
+summary:
+  en: "You don't need a diploma to work as a hairdresser or beautician. KvK says training is 'not mandatory, but important'. A few beauty treatments do have legal rules: see the steps."
+  nl: "Je hebt geen diploma nodig om als kapper of schoonheidsspecialist te werken. Volgens de KvK is een opleiding niet verplicht, maar wel belangrijk. Voor een paar schoonheidsbehandelingen gelden wel wettelijke regels: zie de stappen."
+  ar: ""
+  ti: ""
+  so: ""
+regulation_note: "Nail technician: KvK's page could not be read on 30 Nov 2026, so the rules for nail technicians are not separately confirmed."
+language:
+  dutch_legal_minimum: null
+  legal_source: "https://www.kvk.nl/starten/voor-jezelf-beginnen-als-kapper-doe-je-zo/"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: pc-diploma
+  order: 1
+  text:
+    en: "An mbo diploma (for example Schoonheidsverzorging or Kapper) is not required, but it helps you get hired and win customers' trust."
+    nl: "Een mbo-diploma (bijvoorbeeld Schoonheidsverzorging of Kapper) is niet verplicht, maar helpt bij het vinden van werk en het vertrouwen van klanten."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://www.kvk.nl/starten/een-eigen-schoonheidssalon-beginnen/"
+  last_checked: '2026-11-30'
+  verified: true
+- id: pc-treatments
+  order: 2
+  text:
+    en: "Beauticians: you may not inject botox or fillers; only a qualified doctor may. Permanent make-up and tattoos are only allowed at a location with a GGD permit. Laser and IPL treatments are allowed. Follow the hygiene rules, and wear gloves for treatments that pierce the skin."
+    nl: "Schoonheidsspecialisten: je mag geen botox of fillers injecteren; dat mag alleen een bevoegde arts. Permanente make-up en tatoeages mogen alleen op een locatie met een vergunning van de GGD. Laser- en IPL-behandelingen mag je doen. Houd je aan de hygiëneregels, en draag handschoenen bij behandelingen waarbij je de huid doorboort."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  links:
+  - "https://ondernemersplein.overheid.nl/bedrijf-starten/starten-als-zzper/stappenplan-starten-met-een-schoonheidssalon/"
+  - "https://www.kvk.nl/starten/een-eigen-schoonheidssalon-beginnen/"
+  source: "https://ondernemersplein.overheid.nl/bedrijf-starten/starten-als-zzper/stappenplan-starten-met-een-schoonheidssalon/"
+  last_checked: '2026-11-30'
+  verified: true
+alternatives: []
+interim: []
+review_due: '2027-05-30'

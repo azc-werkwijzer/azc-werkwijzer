@@ -1,29 +1,37 @@
-# PROFESSION: Teacher
+# PROFESSION: Teacher (all levels)
 # route: regulated | unregulated | vocational | self_employed | no_diploma
 # Only list steps that are extra to the route; the route's own steps are shown first.
+# Steps for one job in a group start with its name ("Beauticians: ...").
 
 id: teacher
 route: regulated
 name:
-  en: Teacher
-  nl: Leraar
+  en: "Teacher: primary, secondary, mbo, hbo, university"
+  nl: "Leraar: basisonderwijs, voortgezet onderwijs, mbo, hbo, universiteit"
   ar: ""
   ti: ""
   so: ""
 also_known_as:
+- teacher
 - science teacher
 - maths teacher
 - primary school teacher
-- biology teacher
+- secondary school teacher
 - leraar
 - docent
 - juf
 - meester
+- pabo
+- mbo docent
+- hbo docent
+- lecturer
+- university lecturer
+- docent hoger onderwijs
 regulated_by: duo
-regulation_source: "https://duo.nl/particulier/buitenlands-diploma-in-nederland/werken-als-leraar.jsp"
+regulation_source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/werken-in-het-onderwijs/lesgeven-met-buitenlandse-opleiding"
 summary:
-  en: "To teach long-term in a Dutch school with a diploma from outside the EU, you need recognition from DUO. It's free, but you need a completed teacher training, not only a degree in your subject."
-  nl: "Om met een diploma van buiten de EU langdurig les te geven op een Nederlandse school, heb je erkenning van DUO nodig. Dat is gratis, maar je hebt een afgeronde lerarenopleiding nodig, niet alleen een diploma in je vak."
+  en: "Primary and secondary schools need a teaching qualification (bevoegdheid). With a foreign teaching diploma you ask DUO for recognition, which is free. Mbo, hbo and university each work differently: see the steps."
+  nl: "Voor het basis- en voortgezet onderwijs heb je een onderwijsbevoegdheid nodig. Met een buitenlands lerarendiploma vraag je erkenning aan bij DUO; dat is gratis. Mbo, hbo en universiteit werken elk anders: zie de stappen."
   ar: ""
   ti: ""
   so: ""
@@ -52,11 +60,66 @@ steps:
   source: "https://duo.nl/particulier/buitenlands-diploma-in-nederland/werken-als-leraar.jsp"
   last_checked: '2026-11-28'
   verified: true
-- id: teacher-dutch
+- id: teacher-primary
   order: 2
   text:
-    en: "Start Dutch lessons now. Primary and special education require Dutch B2. For secondary school DUO doesn't state a level, but you will teach in Dutch."
-    nl: "Begin nu met Nederlandse les. Voor basisonderwijs en speciaal onderwijs is B2 verplicht. Voor het voortgezet onderwijs noemt DUO geen niveau, maar je geeft les in het Nederlands."
+    en: "Primary school (basisonderwijs): the Dutch qualification comes from the 4-year pabo. With DUO recognition of your foreign qualification you may teach in primary school. You need Dutch at B2."
+    nl: "Basisonderwijs: de Nederlandse bevoegdheid haal je met de 4-jarige pabo. Met erkenning van DUO van je buitenlandse bevoegdheid mag je lesgeven in het basisonderwijs. Je hebt Nederlands op B2 nodig."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  links:
+  - "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/werken-in-het-onderwijs/welke-onderwijsbevoegdheden-zijn-er"
+  - "https://duo.nl/particulier/buitenlands-diploma-in-nederland/werken-als-leraar.jsp"
+  source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/werken-in-het-onderwijs/welke-onderwijsbevoegdheden-zijn-er"
+  last_checked: '2026-11-30'
+  verified: true
+- id: teacher-secondary
+  order: 3
+  text:
+    en: "Secondary school: a second-degree qualification (tweedegraads, from a hogeschool) covers the lower years of havo and vwo, and vmbo. A first-degree qualification (eerstegraads, from a hogeschool master or university) covers all classes. Without recognition, lateral entry (zij-instroom, 2 years) or a teacher training are the other routes."
+    nl: "Voortgezet onderwijs: een tweedegraads bevoegdheid (via een hogeschool) geldt voor de onderbouw van havo en vwo, en het vmbo. Een eerstegraads bevoegdheid (via een hbo-master of universiteit) geldt voor alle klassen. Zonder erkenning zijn zij-instroom (2 jaar) of een lerarenopleiding de andere routes."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/werken-in-het-onderwijs/leraar-voortgezet-onderwijs"
+  last_checked: '2026-11-30'
+  verified: true
+- id: teacher-mbo
+  order: 4
+  text:
+    en: "Mbo (vocational school): with a degree at Dutch higher-education level but no teaching qualification, you can teach if you finish a course for a pedagogical-didactic certificate (pedagogisch-didactisch getuigschrift) within 2 years. You need good Dutch to follow it."
+    nl: "Mbo: met een diploma op Nederlands hbo-niveau maar zonder lesbevoegdheid mag je lesgeven als je binnen 2 jaar een opleiding voor een pedagogisch-didactisch getuigschrift afrondt. Daarvoor moet je goed Nederlands kunnen."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/werken-in-het-onderwijs/lesgeven-met-buitenlandse-opleiding"
+  last_checked: '2026-11-30'
+  verified: true
+- id: teacher-higher
+  order: 5
+  text:
+    en: "Hbo and university: the government sets no teaching qualification. You usually need a degree from a hogeschool or university, and many institutions expect you to obtain a basic teaching qualification (BKO) once you work there."
+    nl: "Hbo en universiteit: de overheid stelt geen eisen aan een onderwijsbevoegdheid. Je hebt meestal een diploma van een hogeschool of universiteit nodig, en veel instellingen verwachten dat je een basiskwalificatie onderwijs (BKO) haalt als je er werkt."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/werken-in-het-onderwijs/hoe-word-ik-docent-in-het-hoger-onderwijs"
+  last_checked: '2026-11-30'
+  verified: true
+- id: teacher-dutch
+  order: 6
+  text:
+    en: "Start Dutch lessons now. For secondary school and mbo DUO doesn't state a level, but you will teach in Dutch."
+    nl: "Begin nu met Nederlandse les. Voor het voortgezet onderwijs en mbo noemt DUO geen niveau, maar je geeft les in het Nederlands."
     ar: ""
     ti: ""
     so: ""
@@ -65,9 +128,9 @@ steps:
   source: "https://duo.nl/particulier/buitenlands-diploma-in-nederland/werken-als-leraar.jsp"
   last_checked: '2026-11-28'
   verified: false
-  verify_note: Exact Dutch level for secondary school is not stated by DUO.
+  verify_note: Exact Dutch level for secondary school and mbo is not stated by DUO or Rijksoverheid.
 - id: teacher-documents
-  order: 3
+  order: 7
   text:
     en: "Collect your education and work history in date order, diplomas, transcripts, language certificates and a copy of your passport or ID. Documents not in Dutch, English or German need a sworn translation: DUO doesn't handle applications without translations."
     nl: "Verzamel je opleidings- en werkgeschiedenis op datum, diploma's, cijferlijsten, taalcertificaten en een kopie van je paspoort of ID. Documenten die niet in het Nederlands, Engels of Duits zijn, moeten beëdigd vertaald worden: DUO behandelt geen aanvragen zonder vertalingen."
@@ -80,7 +143,7 @@ steps:
   last_checked: '2026-11-28'
   verified: true
 - id: teacher-apply
-  order: 4
+  order: 8
   text:
     en: Apply to DUO via mijn.duo.nl (needs DigiD) or with the paper form. DUO may check your diploma with the school where you studied.
     nl: Vraag erkenning aan bij DUO via mijn.duo.nl (met DigiD) of met het papieren formulier. DUO kan je diploma controleren bij de school waar je studeerde.

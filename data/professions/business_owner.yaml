@@ -1,0 +1,62 @@
+# PROFESSION: Business owner
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+
+id: business_owner
+route: self_employed
+name:
+  en: Business owner
+  nl: Ondernemer
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- entrepreneur
+- self-employed
+- own business
+- shop owner
+- trader
+- ondernemer
+- zelfstandige
+- zzp
+- eigen bedrijf
+- eigen zaak
+- winkel
+- fashion
+- kledingwinkel
+summary:
+  en: "Running your own business needs no diploma in most trades. What matters is your residence status: with a residence permit you can start right away. Some trades have their own rules, so check yours on business.gov.nl."
+  nl: "Voor een eigen bedrijf heb je in de meeste branches geen diploma nodig. Wat telt is je verblijfsstatus: met een verblijfsvergunning kun je meteen beginnen. Sommige branches hebben eigen regels, dus check die van jou op ondernemersplein.nl."
+  ar: ""
+  ti: ""
+  so: ""
+regulated_by: null
+regulation_source: "https://www.kvk.nl/en/starting/how-to-start-your-own-business-as-a-statushouder/"
+language:
+  dutch_legal_minimum: null
+  legal_source: "https://www.kvk.nl/en/starting/how-to-start-your-own-business-as-a-statushouder/"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: business-forward
+  order: 1
+  text:
+    en: Forward Inc runs entrepreneurship programmes in English in Amsterdam and Rotterdam.
+    nl: Forward Inc heeft ondernemersprogramma's in het Engels in Amsterdam en Rotterdam.
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://help.unhcr.org/netherlands/where-to-seek-help/employment"
+  last_checked: '2026-11-28'
+  verified: true
+alternatives: []
+interim: []
+review_due: '2027-05-30'

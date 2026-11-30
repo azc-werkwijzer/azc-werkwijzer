@@ -44,9 +44,8 @@
     - procedure_6m_plus
     contact: uwv
     source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-werken"
-    last_checked: '2026-11-28'
-    verified: false
-    verify_note: "VNG (2025) says asylum seekers without a permit may not be self-employed at all. Rijksoverheid and UWV (2026) say they may, with a TWV. Ask COA."
+    last_checked: '2026-11-30'
+    verified: true
   - id: brp
     order: 3
     text:
