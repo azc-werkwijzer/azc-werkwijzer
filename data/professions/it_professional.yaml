@@ -1,0 +1,72 @@
+# PROFESSION: IT professional
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+
+id: it_professional
+route: unregulated
+name:
+  en: IT professional
+  nl: IT-professional
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- software developer
+- programmer
+- network engineer
+- IT support
+- developer
+- programmeur
+regulated_by: null
+regulation_source: "https://www.nederlandwereldwijd.nl/buitenlands-diploma-in-nederland/beroepserkenning-beschermd-beroep"
+summary:
+  en: "IT is not a protected profession. You don't need permission to work in it. An employer may ask for a diploma evaluation."
+  nl: IT is geen beschermd beroep. Je hebt geen toestemming nodig om erin te werken. Een werkgever kan wel om een diplomawaardering vragen.
+  ar: ""
+  ti: ""
+  so: ""
+language:
+  dutch_legal_minimum: null
+  legal_source: "https://www.nederlandwereldwijd.nl/buitenlands-diploma-in-nederland/beroepserkenning-beschermd-beroep"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: true
+  verified: false
+steps:
+- id: it-network
+  order: 1
+  text:
+    en: "Join a refugee tech programme, such as the ones Refugee Talent Hub runs with employers."
+    nl: "Doe mee aan een techprogramma voor vluchtelingen, zoals die van Refugee Talent Hub met werkgevers."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  contact: refugee_talent_hub
+  source: "https://help.unhcr.org/netherlands/where-to-seek-help/employment"
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: "UNHCR lists these for people with a residence permit. Whether they accept people in the procedure: check per organisation."
+- id: it-freelance
+  order: 2
+  text:
+    en: "Freelance IT work is possible after 6 months in the procedure, but only if each client applies for a work permit (TWV) for you. In practice that's hard."
+    nl: "Freelance IT-werk kan na 6 maanden in de procedure, maar alleen als elke opdrachtgever een TWV voor je aanvraagt. In de praktijk is dat lastig."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - procedure_6m_plus
+  source: "https://www.uwv.nl/nl/werkvergunning/asielzoeker"
+  last_checked: '2026-11-28'
+  verified: true
+alternatives:
+- it_helpdesk
+interim:
+- volunteer_it_help
+review_due: '2027-05-30'

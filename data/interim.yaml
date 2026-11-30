@@ -1,0 +1,221 @@
+# INTERIM OPTIONS AND ALTERNATIVES
+# kind: volunteer (shown when the stage allows volunteering),
+#       paid (shown when the stage allows paid work),
+#       learning (always shown)
+# general: true  -> shown to everyone, not only when a profession links to it.
+# stages: optional, limits an option to these stage ids.
+# Ideas without a source are suggestions, not facts.
+
+- id: volunteer_general
+  kind: volunteer
+  text:
+    en: "Volunteering is allowed from day one, if the organisation has a volunteer declaration (vrijwilligersverklaring) from UWV. The organisation must be non-profit and the work mostly unpaid. A declaration lasts 3 years."
+    nl: "Vrijwilligerswerk mag vanaf de eerste dag, als de organisatie een vrijwilligersverklaring van UWV heeft. De organisatie moet zonder winstoogmerk zijn en het werk grotendeels onbetaald. Een verklaring is 3 jaar geldig."
+    ar: ""
+    ti: ""
+    so: ""
+  general: true
+  source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-vrijwilligerswerk-doen"
+  last_checked: '2026-11-28'
+  verified: true
+- id: casual_work
+  kind: paid
+  text:
+    en: "Casual paid work, such as in restaurants, catering or cleaning, is allowed from 6 months after your asylum application, with a TWV. If you live in COA housing, part of what you earn goes to COA. Rijksoverheid's example: with EUR 1,300 net, EUR 563.49 goes to COA."
+    nl: "Tijdelijk betaald werk, zoals in restaurants, catering of schoonmaak, mag vanaf 6 maanden na je asielaanvraag, met een TWV. Woon je bij het COA, dan gaat een deel van je inkomen naar het COA. Voorbeeld van de Rijksoverheid: bij 1.300 euro netto gaat 563,49 euro naar het COA."
+    ar: ""
+    ti: ""
+    so: ""
+  general: true
+  source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-werken"
+  last_checked: '2026-11-28'
+  verified: true
+- id: coa_lessons
+  kind: learning
+  text:
+    en: COA offers Dutch and English lessons at its locations. Ask at your location.
+    nl: Het COA geeft Nederlandse en Engelse les op de locaties. Vraag ernaar op je locatie.
+    ar: ""
+    ti: ""
+    so: ""
+  general: true
+  source: "Project's COA contact"
+  last_checked: '2026-11-28'
+  verified: true
+- id: uaf_academy
+  kind: learning
+  text:
+    en: "UAF Academy: free self-study Dutch up to level B1, also for people still in the asylum procedure."
+    nl: "UAF Academy: gratis zelfstudie Nederlands tot niveau B1, ook voor mensen die nog in de asielprocedure zitten."
+    ar: ""
+    ti: ""
+    so: ""
+  general: true
+  contact: uaf
+  source: "https://www.uaf.nl/en/ondersteuning/ik-wil-advies/verblijfsvergunning/"
+  last_checked: '2026-11-28'
+  verified: true
+- id: university_courses
+  kind: learning
+  text:
+    en: "Several universities (Utrecht, Leiden, Radboud, TU/e, UvA, Wageningen) offer free courses for asylum seekers."
+    nl: "Meerdere universiteiten (Utrecht, Leiden, Radboud, TU/e, UvA, Wageningen) bieden gratis cursussen voor asielzoekers."
+    ar: ""
+    ti: ""
+    so: ""
+  general: true
+  stages:
+  - procedure_under_6m
+  - procedure_6m_plus
+  - procedure_no_work
+  source: "https://www.uaf.nl/en/ondersteuning/ik-wil-advies/verblijfsvergunning/"
+  last_checked: '2026-11-28'
+  verified: true
+- id: volunteer_health
+  kind: volunteer
+  text:
+    en: "Volunteer in health promotion, for example at a community centre."
+    nl: "Vrijwilligerswerk in gezondheidsvoorlichting, bijvoorbeeld in een buurthuis."
+    ar: ""
+    ti: ""
+    so: ""
+- id: volunteer_interpreting
+  kind: volunteer
+  text:
+    en: Volunteer as an interpreter for people who speak your language.
+    nl: Vrijwilligerswerk als tolk voor mensen die jouw taal spreken.
+    ar: ""
+    ti: ""
+    so: ""
+- id: volunteer_homework_help
+  kind: volunteer
+  text:
+    en: "Help children with homework, Dutch or maths, in the azc or a community centre."
+    nl: "Help kinderen met huiswerk, Nederlands of rekenen, in het azc of een buurthuis."
+    ar: ""
+    ti: ""
+    so: ""
+- id: volunteer_it_help
+  kind: volunteer
+  text:
+    en: "Give IT help in the azc, teach digital skills, or build websites for non-profits."
+    nl: "Geef IT-hulp in het azc, leer anderen digitale vaardigheden of bouw websites voor goede doelen."
+    ar: ""
+    ti: ""
+    so: ""
+- id: volunteer_repair_cafe
+  kind: volunteer
+  text:
+    en: Help at a repair café or with maintenance at a community centre.
+    nl: Help bij een repair café of met onderhoud in een buurthuis.
+    ar: ""
+    ti: ""
+    so: ""
+- id: volunteer_clothing_bank
+  kind: volunteer
+  text:
+    en: Help at a clothing bank or a second-hand charity shop.
+    nl: Help bij een kledingbank of een kringloopwinkel van een goed doel.
+    ar: ""
+    ti: ""
+    so: ""
+- id: volunteer_sewing_workshop
+  kind: volunteer
+  text:
+    en: Run or help with a sewing workshop in the azc.
+    nl: Organiseer of help bij een naaiatelier in het azc.
+    ar: ""
+    ti: ""
+    so: ""
+- id: volunteer_food
+  kind: volunteer
+  text:
+    en: "Help at a food bank, a community kitchen or a neighbourhood meal."
+    nl: "Help bij een voedselbank, een buurtkeuken of een buurtmaaltijd."
+    ar: ""
+    ti: ""
+    so: ""
+- id: volunteer_garden
+  kind: volunteer
+  text:
+    en: Help in a community garden or at a care farm.
+    nl: Help in een buurtmoestuin of op een zorgboerderij.
+    ar: ""
+    ti: ""
+    so: ""
+- id: dental_assistant
+  kind: paid
+  text:
+    en: "Dental assistant (tandartsassistent) or prevention assistant. Not a BIG profession, so no BIG procedure."
+    nl: "Tandartsassistent of preventieassistent. Geen BIG-beroep, dus geen BIG-procedure."
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://ondernemersplein.overheid.nl/wetten-en-regels/inschrijven-in-het-big-register/"
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: Not confirmed in the EU database of regulated professions.
+- id: zij_instroom
+  kind: paid
+  text:
+    en: "Lateral entry (zij-instroom): with a completed hbo or university degree, a certificate of good conduct (VOG) and a school that wants to hire you, you teach while you qualify within 2 years."
+    nl: "Zij-instroom: met een afgeronde hbo- of wo-opleiding, een VOG en een school die je wil aannemen, geef je les terwijl je binnen 2 jaar je bevoegdheid haalt."
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://www.rijksoverheid.nl/onderwerpen/werken-in-het-onderwijs/vraag-en-antwoord/lesgeven-met-buitenlandse-opleiding"
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: "Whether a foreign degree needs an IDW evaluation first, and which Dutch level is needed, is not stated."
+- id: teaching_assistant
+  kind: paid
+  text:
+    en: Teaching assistant (onderwijsassistent) or lab assistant (TOA) in a school.
+    nl: Onderwijsassistent of technisch onderwijsassistent (TOA) op een school.
+    ar: ""
+    ti: ""
+    so: ""
+  source: ""
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: Not yet researched.
+- id: it_helpdesk
+  kind: paid
+  text:
+    en: "Helpdesk or IT support jobs, which are often easier to get into."
+    nl: "Helpdesk- of IT-supportbanen, waar je vaak makkelijker instroomt."
+    ar: ""
+    ti: ""
+    so: ""
+  source: ""
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: "Practical advice, not from an official source."
+- id: assistant_electrician
+  kind: paid
+  text:
+    en: "Installation helper or assistant electrician, solar panel fitting, or maintenance jobs."
+    nl: "Monteur-assistent of hulpelektricien, zonnepanelen leggen of onderhoudswerk."
+    ar: ""
+    ti: ""
+    so: ""
+  source: ""
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: "Practical advice, not from an official source."
+- id: fashion_retail_employee
+  kind: paid
+  text:
+    en: Work in a clothing shop.
+    nl: Werken in een kledingwinkel.
+    ar: ""
+    ti: ""
+    so: ""
+- id: tailoring
+  kind: paid
+  text:
+    en: "Tailoring and alterations, as an employee."
+    nl: "Kleermaken en kleding vermaken, in loondienst."
+    ar: ""
+    ti: ""
+    so: ""

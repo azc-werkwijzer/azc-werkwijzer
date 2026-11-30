@@ -1,0 +1,128 @@
+# CONTACTS
+# Every organisation once. Steps point to a contact by its id (contact: idw).
+# Fix a phone number here and it is fixed on every page.
+
+- id: idw
+  name: IDW (Nuffic and SBB)
+  website: "https://idw.nl/en/"
+  phone: +31 79 321 79 30
+  email: "info@idw.nl"
+  hours:
+    en: "Phone: Monday and Thursday, 9:00 to 11:00"
+    nl: "Telefonisch: maandag en donderdag, 9.00 tot 11.00 uur"
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://idw.nl/en/contact/"
+  last_checked: '2026-11-28'
+  verified: true
+- id: big
+  name: BIG register (CIBG)
+  website: "https://english.bigregister.nl"
+  phone: +31 70 340 66 00
+  email: "info@bigregister.nl"
+  source: "https://english.bigregister.nl/service/contact"
+  last_checked: '2026-11-28'
+  verified: true
+- id: duo
+  name: DUO Diplomadiensten
+  website: "https://duo.nl/particulier/buitenlands-diploma-in-nederland/werken-als-leraar.jsp"
+  phone: +31 50 599 77 78
+  email: "diplomadiensten@duo.nl"
+  hours:
+    en: "Phone: working days, 9:00 to 12:00"
+    nl: "Telefonisch: werkdagen, 9.00 tot 12.00 uur"
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://duo.nl/particulier/buitenlands-diploma-in-nederland/werken-als-leraar.jsp"
+  last_checked: '2026-11-30'
+  verified: true
+- id: kvk
+  name: KvK (Chamber of Commerce)
+  website: "https://www.kvk.nl/en/"
+  phone: 088 585 22 22
+  hours:
+    en: "Phone free of charge. Ondernemersplein: working days, 8:30 to 17:00"
+    nl: "Gratis bellen. Ondernemersplein: werkdagen, 8.30 tot 17.00 uur"
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://www.kvk.nl/en/starting/how-to-start-your-own-business-as-a-statushouder/"
+  last_checked: '2026-11-28'
+  verified: true
+- id: qredits
+  name: "Qredits: Ondernemersschool voor Statushouders"
+  website: "https://www.qredits.nl/gemeenten-partners/ondernemersschool-voor-statushouders"
+  note:
+    en: Free programme for entrepreneurs with a residence permit. You need Dutch at level B1. Your municipality or a partner organisation signs people up.
+    nl: Gratis programma voor ondernemers met een verblijfsvergunning. Je hebt Nederlands op niveau B1 nodig. De gemeente of een partnerorganisatie meldt deelnemers aan.
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://www.qredits.nl/gemeenten-partners/ondernemersschool-voor-statushouders"
+  last_checked: '2026-11-30'
+  verified: true
+- id: refugee_talent_hub
+  name: Refugee Talent Hub
+  website: "https://refugeetalenthub.com/"
+  email: "info@refugeetalenthub.com"
+  source: "https://refugeetalenthub.com/contact"
+  last_checked: '2026-11-30'
+  verified: true
+- id: uaf
+  name: UAF
+  website: "https://www.uaf.nl/en/"
+  email: "info@uaf.nl"
+  note:
+    en: Study support for people with a residence permit. Free UAF Academy (Dutch self-study up to B1) also for people in the procedure.
+    nl: Studiebegeleiding voor mensen met een verblijfsvergunning. De gratis UAF Academy (Nederlands zelfstudie tot B1) ook voor mensen in de procedure.
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://www.uaf.nl/en/ondersteuning/ik-wil-advies/verblijfsvergunning/"
+  last_checked: '2026-11-28'
+  verified: true
+- id: vluchtelingenwerk
+  name: VluchtelingenWerk Nederland
+  website: "https://www.vluchtelingenwerk.nl"
+  phone: 085 334 29 00
+  email: "info@vluchtelingenwerk.nl"
+  source: "https://www.vluchtelingenwerk.nl/over-ons/contact"
+  last_checked: '2026-11-30'
+  verified: true
+- id: refugeehelp
+  name: RefugeeHelp (VluchtelingenWerk)
+  website: "https://www.refugeehelp.nl/"
+  note:
+    en: Information for refugees in several languages.
+    nl: Informatie voor vluchtelingen in meerdere talen.
+    ar: ""
+    ti: ""
+    so: ""
+  source: "https://www.refugeehelp.nl/nl/status-holder/118-werk"
+  last_checked: '2026-11-28'
+  verified: true
+- id: coa
+  name: COA
+  note:
+    en: "Ask the COA staff at your location about work, volunteering and your BSN."
+    nl: "Vraag de COA-medewerkers op je locatie naar werk, vrijwilligerswerk en je BSN."
+    ar: ""
+    ti: ""
+    so: ""
+  source: "Project's COA contact"
+  last_checked: '2026-11-28'
+  verified: true
+- id: uwv
+  name: UWV (work permits)
+  website: "https://www.uwv.nl/nl/werkvergunning/asielzoeker"
+  source: "https://www.uwv.nl/nl/werkvergunning/asielzoeker"
+  last_checked: '2026-11-28'
+  verified: true
+- id: rvo
+  name: RVO (spray licence)
+  website: "https://www.rvo.nl/onderwerpen/bestrijdingsmiddelen/bewijs-van-vakbekwaamheid"
+  source: "https://www.rvo.nl/onderwerpen/bestrijdingsmiddelen/bewijs-van-vakbekwaamheid"
+  last_checked: '2026-11-30'
+  verified: true

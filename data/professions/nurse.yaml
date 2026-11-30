@@ -1,0 +1,87 @@
+# PROFESSION: Nurse
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+
+id: nurse
+route: regulated
+name:
+  en: Nurse
+  nl: Verpleegkundige
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- nurse
+- verpleegkundige
+- verpleger
+- midwife assistant
+regulated_by: big
+regulation_source: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+summary:
+  en: "Nurse (verpleegkundige) is a protected title. You need to be in the BIG register, and you need a Dutch B2 certificate."
+  nl: Verpleegkundige is een beschermde titel. Je moet in het BIG-register staan en je hebt een certificaat Nederlands op B2 nodig.
+  ar: ""
+  ti: ""
+  so: ""
+language:
+  dutch_legal_minimum: B2
+  legal_source: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: nurse-wizard
+  order: 1
+  text:
+    en: "Use the BIG advice wizard to find out which procedure applies to you, and sign up for a BIG information meeting."
+    nl: "Gebruik de BIG-advieswijzer om te zien welke procedure voor jou geldt, en meld je aan voor een informatiebijeenkomst van BIG."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  contact: big
+  link: "https://advieswijzer.bigregister.nl/en"
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence"
+  last_checked: '2026-11-30'
+  verified: true
+- id: nurse-language
+  order: 2
+  text:
+    en: "Get a Dutch certificate at level B2 (for nursing at mbo level). Check BIG's language page for which exams count."
+    nl: Haal een certificaat Nederlands op niveau B2 (voor verpleegkunde op mbo-niveau). Kijk op de taalpagina van BIG welke examens tellen.
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  link: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+  last_checked: '2026-11-30'
+  verified: true
+- id: nurse-apply
+  order: 3
+  text:
+    en: "Collect your documents (diploma, course list, proof that you were allowed to work in your profession, sworn translations) and apply online via mijn.bigregister.nl."
+    nl: "Verzamel je documenten (diploma, vakkenlijst, bewijs dat je je beroep mocht uitoefenen, beëdigde vertalingen) en vraag online aan via mijn.bigregister.nl."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - statushouder
+  contact: big
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/processing-time-and-costs"
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: "Applying online needs DigiD, so a BSN. Whether people still in the asylum procedure can apply is unknown. Ask COA or BIG."
+alternatives:
+- care_worker
+interim:
+- volunteer_health
+- volunteer_interpreting
+review_due: '2027-05-30'

@@ -1,0 +1,78 @@
+# Once a month: checks every link on the site and lists facts that are due for review.
+# If anything needs attention, it opens an issue (a to-do) and GitHub emails you.
+# You can also run it by hand: Actions tab > "Monthly link and review check" > "Run workflow".
+name: Monthly link and review check
+
+on:
+  schedule:
+    - cron: "0 6 1 * *" # 06:00 UTC on the 1st of every month
+  workflow_dispatch:
+
+permissions:
+  contents: write # to save the date of the last run (keeps the schedule active)
+  issues: write # to open the to-do issue
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-retries 3
+            --timeout 30
+            --accept 200..=299,429
+            "./data/**/*.yaml"
+            "./index.html"
+          output: ./lychee/out.md
+          fail: false
+
+      - name: List facts due for review
+        id: review
+        run: |
+          set +e
+          node scripts/check-data.js --overdue > review.md
+          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Write the report
+        id: report
+        if: steps.lychee.outputs.exit_code != 0 || steps.review.outputs.exit_code != 0
+        run: |
+          {
+            echo "This is the automatic monthly check. Fix what's listed below, then close this issue."
+            echo
+            if [ "${{ steps.lychee.outputs.exit_code }}" != "0" ]; then
+              echo "## Broken links"
+              echo
+              echo "Some government sites block robots, so a link listed here may still work in a normal browser. Open it to check."
+              echo
+              cat ./lychee/out.md
+              echo
+            fi
+            cat review.md
+          } > report.md
+          echo "has_report=true" >> "$GITHUB_OUTPUT"
+
+      - name: Open an issue
+        if: steps.report.outputs.has_report == 'true'
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "Monthly check: links or facts need attention"
+          content-filepath: ./report.md
+          labels: monthly check
+
+      # GitHub pauses scheduled checks in a public repository after 60 days without changes.
+      # Saving the date of this run counts as a change and keeps the monthly check running.
+      - name: Save the date of this run
+        run: |
+          date -u +%Y-%m-%d > .github/last-monthly-check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/last-monthly-check
+          git commit -m "Monthly check ran on $(date -u +%Y-%m-%d)" || exit 0
+          git push

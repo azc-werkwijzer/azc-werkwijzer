@@ -1,0 +1,18 @@
+# Checks the data files for mistakes on every change.
+# A red cross on GitHub means the check found something: click it to see what.
+name: Check data files
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the data files
+        run: node scripts/check-data.js

@@ -1,0 +1,57 @@
+# PROFESSION: Care worker
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+
+id: care_worker
+route: vocational
+name:
+  en: Care worker
+  nl: Zorgmedewerker
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- helpende
+- verzorgende
+- zorghulp
+- carer
+- care assistant
+- elderly care
+regulated_by: null
+regulation_source: "https://ondernemersplein.overheid.nl/wetten-en-regels/inschrijven-in-het-big-register/"
+summary:
+  en: "Care jobs such as helpende, verzorgende or zorghulp are not among the BIG-registered professions, so there is no BIG procedure. This is often the quicker way into care."
+  nl: "Zorgbanen zoals helpende, verzorgende of zorghulp staan niet in het BIG-register, dus er is geen BIG-procedure. Dit is vaak de snellere weg de zorg in."
+  ar: ""
+  ti: ""
+  so: ""
+language:
+  dutch_legal_minimum: null
+  legal_source: "https://ondernemersplein.overheid.nl/wetten-en-regels/inschrijven-in-het-big-register/"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: care-title
+  order: 1
+  text:
+    en: Ask care employers and mbo schools in your region about work-learn routes (BBL) into care.
+    nl: Vraag zorgorganisaties en mbo-scholen in je regio naar leerwerktrajecten (BBL) in de zorg.
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://ondernemersplein.overheid.nl/wetten-en-regels/inschrijven-in-het-big-register/"
+  last_checked: '2026-11-30'
+  verified: false
+  verify_note: "Practical advice, not from an official source. Whether the title 'verzorgende IG' can be earned with a foreign diploma is not confirmed."
+alternatives: []
+interim:
+- volunteer_health
+review_due: '2027-05-30'

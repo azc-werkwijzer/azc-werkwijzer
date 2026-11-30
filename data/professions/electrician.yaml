@@ -1,0 +1,57 @@
+# PROFESSION: Electrician
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+
+id: electrician
+route: vocational
+name:
+  en: Electrician
+  nl: Elektricien
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- installer
+- elektricien
+- elektromonteur
+- installateur
+regulated_by: null
+regulation_source: "https://wetten.overheid.nl/BWBR0023396"
+summary:
+  en: Electrician is not a regulated profession in the Netherlands. But employers usually expect an mbo-level diploma and safety certificates.
+  nl: Elektricien is geen gereglementeerd beroep in Nederland. Maar werkgevers verwachten meestal een diploma op mbo-niveau en veiligheidscertificaten.
+  ar: ""
+  ti: ""
+  so: ""
+regulation_note: Not on the Dutch list of regulated professions (checked 28 Nov 2026). Still to check in the EU database.
+language:
+  dutch_legal_minimum: null
+  legal_source: "https://wetten.overheid.nl/BWBR0023396"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: electrician-courses
+  order: 1
+  text:
+    en: Get the safety certificates employers ask for. VCA is the most common; NEN 3140 depends on the job.
+    nl: Haal de veiligheidscertificaten waar werkgevers om vragen. VCA is het meest gevraagd; NEN 3140 hangt af van de baan.
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://wetten.overheid.nl/BWBR0023396"
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: "Employer expectations come from recruiter pages, not official sources. Course costs not found."
+alternatives:
+- assistant_electrician
+interim:
+- volunteer_repair_cafe
+review_due: '2027-05-30'

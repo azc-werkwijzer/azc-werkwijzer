@@ -1,0 +1,122 @@
+# PROFESSION: Dentist
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+
+id: dentist
+route: regulated
+name:
+  en: Dentist
+  nl: Tandarts
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- dental surgeon
+- tandarts
+regulated_by: big
+regulation_source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence"
+summary:
+  en: You can only work as a dentist once you are in the BIG register. With a diploma from outside the EU you need a Certificate of Professional Competence. It takes 6 to 18 months on average.
+  nl: Je mag pas als tandarts werken als je in het BIG-register staat. Met een diploma van buiten de EU heb je een verklaring van vakbekwaamheid nodig. Dat duurt gemiddeld 6 tot 18 maanden.
+  ar: ""
+  ti: ""
+  so: ""
+language:
+  dutch_legal_minimum: B2+
+  legal_source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: dentist-wizard
+  order: 1
+  text:
+    en: Use the BIG advice wizard and sign up for a BIG information meeting.
+    nl: Gebruik de BIG-advieswijzer en meld je aan voor een informatiebijeenkomst van BIG.
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  contact: big
+  link: "https://advieswijzer.bigregister.nl/en"
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence"
+  last_checked: '2026-11-28'
+  verified: true
+- id: dentist-language
+  order: 2
+  text:
+    en: "Learn Dutch to level B2+ in all four skills, with an exam certificate from a provider on BIG's list. Also prove you can read English at B2."
+    nl: "Leer Nederlands tot niveau B2+ in alle vier de vaardigheden, met een examencertificaat van een aanbieder op de lijst van BIG. Laat ook zien dat je Engels kunt lezen op B2."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  cost:
+    amount_eur: 145
+    note:
+      en: "English reading test at Radboud in'to Languages"
+      nl: "Engelse leestoets bij Radboud in'to Languages"
+      ar: ""
+      ti: ""
+      so: ""
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence"
+  last_checked: '2026-11-28'
+  verified: true
+- id: dentist-apply
+  order: 3
+  text:
+    en: "Collect your documents (diploma, course list, proof that you were allowed to work in your profession, sworn translations) and apply online via mijn.bigregister.nl."
+    nl: "Verzamel je documenten (diploma, vakkenlijst, bewijs dat je je beroep mocht uitoefenen, beëdigde vertalingen) en vraag online aan via mijn.bigregister.nl."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - statushouder
+  contact: big
+  cost:
+    amount_eur: 0
+    note:
+      en: "Free now, EUR 102.86 from 1 January 2027"
+      nl: "Nu gratis, 102,86 euro vanaf 1 januari 2027"
+      ar: ""
+      ti: ""
+      so: ""
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/processing-time-and-costs"
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: "Applying online needs DigiD, so a BSN. Whether people still in the asylum procedure can apply is unknown. Ask COA or BIG."
+- id: dentist-tests
+  order: 4
+  text:
+    en: "Pass the AKV test, then the BI-test at ACTA Amsterdam. You get one attempt at the BI-test."
+    nl: Haal de AKV-toets en daarna de BI-toets bij ACTA in Amsterdam. Voor de BI-toets heb je één poging.
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - statushouder
+  cost:
+    amount_eur: 2733.25
+    note:
+      en: BI-test; the AKV test is EUR 530 on top
+      nl: BI-toets; de AKV-toets kost 530 euro extra
+      ar: ""
+      ti: ""
+      so: ""
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/tests"
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: "BIG pages show both EUR 1,500 and EUR 2,733.25 for the BI-test. Confirm with BIG."
+alternatives:
+- dental_assistant
+interim:
+- volunteer_health
+- volunteer_interpreting
+review_due: '2026-12-31'

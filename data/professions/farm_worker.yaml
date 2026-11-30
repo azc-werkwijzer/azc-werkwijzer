@@ -1,0 +1,59 @@
+# PROFESSION: Farm worker
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+
+id: farm_worker
+route: unregulated
+name:
+  en: Farm worker
+  nl: Medewerker landbouw
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- farmer
+- agriculture
+- boer
+- landbouw
+- tuinbouw
+- greenhouse
+- kas
+regulated_by: null
+regulation_source: "https://www.rvo.nl/onderwerpen/bestrijdingsmiddelen/bewijs-van-vakbekwaamheid"
+summary:
+  en: "Farm work is open to anyone. You only need a licence (bewijs van vakbekwaamheid) to use, buy or store professional plant protection products (pesticides)."
+  nl: "Landbouwwerk is voor iedereen open. Alleen voor het gebruiken, kopen of opslaan van professionele gewasbeschermingsmiddelen heb je een bewijs van vakbekwaamheid nodig."
+  ar: ""
+  ti: ""
+  so: ""
+regulation_note: "RVO doesn't say outright that farm work without pesticides needs no licence. Nothing on the Dutch list suggests it does."
+language:
+  dutch_legal_minimum: null
+  legal_source: "https://www.rvo.nl/onderwerpen/bestrijdingsmiddelen/bewijs-van-vakbekwaamheid"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: farm-spray
+  order: 1
+  text:
+    en: Have a spray licence from another country? Bureau Erkenningen assesses foreign diplomas for the Dutch licence.
+    nl: "Heb je een spuitlicentie uit een ander land? Bureau Erkenningen beoordeelt buitenlandse diploma's voor het Nederlandse bewijs."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  contact: rvo
+  source: "https://www.rvo.nl/onderwerpen/bestrijdingsmiddelen/bewijs-van-vakbekwaamheid"
+  last_checked: '2026-11-30'
+  verified: true
+alternatives: []
+interim:
+- volunteer_garden
+review_due: '2027-05-30'

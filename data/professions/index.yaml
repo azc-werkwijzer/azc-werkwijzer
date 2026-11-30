@@ -1,0 +1,19 @@
+# LIST OF PROFESSION FILES
+# Add a new profession file in this folder, then add its id (the file name without .yaml) here.
+# The order here is the order on the website.
+
+- dentist
+- teacher
+- it_professional
+- electrician
+- business_owner_fashion
+- nurse
+- care_worker
+- chef
+- baker
+- butcher
+- fishmonger
+- farm_worker
+- car_mechanic
+- building_trades
+- retail
