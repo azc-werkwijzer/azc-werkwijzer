@@ -52,7 +52,7 @@ If a translation contains a double quote `"`, write it as `\"`.
 
 ## Add a profession
 
-1. Copy an existing file in `data/professions/` that is similar (for example `baker.yaml`).
+1. Copy an existing file in `data/professions/` that is similar (for example `farm_worker.yaml`).
 2. Give it a new name, using only small letters and `_`, for example `tailor.yaml`.
 3. Change `id:` inside the file to the same name (`tailor`).
 4. Change the texts, steps and sources.
@@ -70,3 +70,7 @@ Once a month, GitHub opens an issue if links are broken or facts are more than s
 3. Anything you can't confirm: set `verified: false` and write why in `verify_note`.
 
 Extra dates to check: 1 January (BIG fees change on 1 January 2027), and whenever the rules on asylum seekers and work change.
+
+## Groups of professions
+
+Some files cover a group of jobs with the same advice: `food_trades.yaml` (chef, baker, butcher, fishmonger) and `technical_trades.yaml` (electrician, car mechanic, building). Where one job in a group has its own rule, such as the APK diploma for car inspections, the step says so at the start ("Car mechanics: …"). Add every job title people might type to `also_known_as`, so the search finds the group.
