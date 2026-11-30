@@ -1,0 +1,103 @@
+# PROFESSION GROUP: Technical trades
+# route: regulated | unregulated | vocational | self_employed | no_diploma
+# Only list steps that are extra to the route; the route's own steps are shown first.
+# also_known_as: search words, so people find this group by their own job title.
+
+id: technical_trades
+route: vocational
+name:
+  en: "Technical trades: electrician, car mechanic, building"
+  nl: "Technische vakken: elektricien, automonteur, bouw"
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- electrician
+- elektricien
+- elektromonteur
+- installer
+- installateur
+- mechanic
+- car mechanic
+- monteur
+- automonteur
+- garage
+- auto
+- construction
+- bouw
+- bouwvakker
+- bricklayer
+- metselaar
+- carpenter
+- timmerman
+- plasterer
+- stukadoor
+- painter
+- schilder
+regulated_by: null
+regulation_source: "https://wetten.overheid.nl/BWBR0023396"
+summary:
+  en: "Electrician, car mechanic and most building jobs are not regulated professions, so you need no permission to work in them. Employers decide, and they usually want to see your level and safety certificates. A few specific tasks do need a Dutch diploma or recognition: see the steps below."
+  nl: "Elektricien, automonteur en de meeste bouwbanen zijn geen gereglementeerde beroepen, dus je hebt geen toestemming nodig. Werkgevers beslissen, en die willen meestal je niveau en veiligheidscertificaten zien. Voor een paar specifieke taken heb je wel een Nederlands diploma of erkenning nodig: zie de stappen hieronder."
+  ar: ""
+  ti: ""
+  so: ""
+regulation_note: "Electrician: not on the Dutch list of regulated professions (checked 28 Nov 2026), still to check in the EU database."
+language:
+  dutch_legal_minimum: null
+  legal_source: "https://wetten.overheid.nl/BWBR0023396"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: tech-vca
+  order: 1
+  text:
+    en: "Get the safety certificates employers ask for. VCA is the most common in building and installation work. Electricians may also need NEN 3140, depending on the job."
+    nl: "Haal de veiligheidscertificaten waar werkgevers om vragen. VCA is het meest gevraagd in de bouw en installatietechniek. Elektriciens hebben soms ook NEN 3140 nodig, afhankelijk van de baan."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://wetten.overheid.nl/BWBR0023396"
+  last_checked: '2026-11-28'
+  verified: false
+  verify_note: "Employer expectations come from recruiter pages, not official sources. Course costs not found."
+- id: tech-apk
+  order: 2
+  text:
+    en: "Car mechanics: to do APK inspections (the yearly vehicle test) you need a Dutch APK diploma, from an IBKI exam. For other garage work, the employer decides."
+    nl: "Automonteurs: voor APK-keuringen heb je een Nederlands APK-diploma nodig, via een examen van IBKI. Voor ander garagewerk beslist de werkgever."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://ondernemersplein.overheid.nl/wetten-en-regels/apk-keuringen-verrichten/"
+  last_checked: '2026-11-30'
+  verified: true
+- id: tech-regulated-building
+  order: 3
+  text:
+    en: "Building: two jobs are regulated and need official recognition first: crane operator (kraanmachinist) and asbestos remover (deskundig asbestverwijderaar). All other building work has no legal entry requirement."
+    nl: "Bouw: twee beroepen zijn gereglementeerd en vragen eerst officiële erkenning: kraanmachinist en deskundig asbestverwijderaar. Voor ander bouwwerk is er geen wettelijke eis."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  link: "https://wetten.overheid.nl/BWBR0023396"
+  source: "https://wetten.overheid.nl/BWBR0023396"
+  last_checked: '2026-11-30'
+  verified: true
+alternatives:
+- assistant_electrician
+interim:
+- volunteer_repair_cafe
+review_due: '2027-05-30'
