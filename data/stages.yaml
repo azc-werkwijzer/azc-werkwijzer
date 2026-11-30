@@ -34,15 +34,14 @@
   volunteering: with_declaration
   self_employed: with_twv
   note:
-    en: "You may do paid work, but your employer must first get a work permit (TWV) for you from UWV. UWV decides within 5 weeks. If you live in COA housing, you pay part of what you earn to COA."
-    nl: "Je mag betaald werk doen, maar je werkgever moet eerst een tewerkstellingsvergunning (TWV) voor je aanvragen bij UWV. UWV beslist binnen 5 weken. Woon je bij het COA, dan betaal je een deel van wat je verdient aan het COA."
+    en: "You may do paid work, but your employer must first get a work permit (TWV) for you from UWV. UWV decides within 5 weeks. You may also work as self-employed (zzp): then each client applies for the TWV. If you live in COA housing, you pay part of what you earn to COA."
+    nl: "Je mag betaald werk doen, maar je werkgever moet eerst een tewerkstellingsvergunning (TWV) voor je aanvragen bij UWV. UWV beslist binnen 5 weken. Je mag ook als zelfstandige (zzp) werken: dan vraagt elke opdrachtgever de TWV aan. Woon je bij het COA, dan betaal je een deel van wat je verdient aan het COA."
     ar: ""
     ti: ""
     so: ""
   source: "https://www.uwv.nl/nl/werkvergunning/asielzoeker"
-  last_checked: '2026-11-28'
-  verified: false
-  verify_note: "Self-employed with a TWV: VNG (2025) says no, Rijksoverheid and UWV (2026) say yes. Ask COA."
+  last_checked: '2026-11-30'
+  verified: true
 - id: procedure_no_work
   label:
     en: "Applied on or after 12 June 2026, and the IND says safe country, Dublin, or false information"

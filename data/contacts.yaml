@@ -95,13 +95,13 @@
   name: RefugeeHelp (VluchtelingenWerk)
   website: "https://www.refugeehelp.nl/"
   note:
-    en: Information for refugees in several languages.
-    nl: Informatie voor vluchtelingen in meerdere talen.
+    en: "Information for refugees in several languages, with separate pages for people still in the asylum procedure and for people with a permit."
+    nl: "Informatie voor vluchtelingen in meerdere talen, met aparte pagina's voor mensen in de asielprocedure en voor statushouders."
     ar: ""
     ti: ""
     so: ""
-  source: "https://www.refugeehelp.nl/nl/status-holder/118-werk"
-  last_checked: '2026-11-28'
+  source: "https://www.refugeehelp.nl/nl/asylum-seeker/125-werk"
+  last_checked: '2026-11-30'
   verified: true
 - id: coa
   name: COA
