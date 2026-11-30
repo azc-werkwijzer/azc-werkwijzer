@@ -79,6 +79,19 @@ steps:
   last_checked: '2026-11-28'
   verified: false
   verify_note: "Applying online needs DigiD, so a BSN. Whether people still in the asylum procedure can apply is unknown. Ask COA or BIG."
+- id: nurse-bi-test
+  order: 4
+  text:
+    en: Nurses also take a professional test (BI-toets) as part of the procedure.
+    nl: Verpleegkundigen doen ook een beroepsinhoudelijke toets (BI-toets) als onderdeel van de procedure.
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - statushouder
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/tests"
+  last_checked: '2026-11-30'
+  verified: true
 alternatives:
 - care_worker
 interim:

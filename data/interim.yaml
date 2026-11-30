@@ -119,14 +119,6 @@
     ar: ""
     ti: ""
     so: ""
-- id: volunteer_sewing_workshop
-  kind: volunteer
-  text:
-    en: Run or help with a sewing workshop in the azc.
-    nl: Organiseer of help bij een naaiatelier in het azc.
-    ar: ""
-    ti: ""
-    so: ""
 - id: volunteer_food
   kind: volunteer
   text:
@@ -203,19 +195,3 @@
   last_checked: '2026-11-28'
   verified: false
   verify_note: "Practical advice, not from an official source."
-- id: fashion_retail_employee
-  kind: paid
-  text:
-    en: Work in a clothing shop.
-    nl: Werken in een kledingwinkel.
-    ar: ""
-    ti: ""
-    so: ""
-- id: tailoring
-  kind: paid
-  text:
-    en: "Tailoring and alterations, as an employee."
-    nl: "Kleermaken en kleding vermaken, in loondienst."
-    ar: ""
-    ti: ""
-    so: ""

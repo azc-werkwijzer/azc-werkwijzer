@@ -2,10 +2,10 @@
 # Add a new profession file in this folder, then add its id (the file name without .yaml) here.
 # The order here is the order on the website.
 
-- dentist
+- big_health
 - teacher
 - it_professional
-- business_owner_fashion
+- business_owner
 - nurse
 - care_worker
 - food_trades
