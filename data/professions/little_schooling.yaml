@@ -1,0 +1,127 @@
+# OPTION: little or no schooling
+# ask_diploma: false -> the website skips the diploma question for this option.
+# alternatives: profession ids are shown as buttons to those professions.
+
+id: little_schooling
+route: unregulated
+ask_diploma: false
+# skip_route_steps: general route steps that are about a diploma, so not shown here.
+skip_route_steps: [idw, translate]
+name:
+  en: I have little or no schooling
+  nl: Ik heb weinig of geen opleiding
+  ar: ""
+  ti: ""
+  so: ""
+also_known_as:
+- no school
+- no education
+- no diploma
+- unskilled
+- any work
+- geen opleiding
+- geen school
+- geen diploma
+- laaggeletterd
+- ongeschoold
+- analfabeet
+- illiterate
+- "can't read"
+regulated_by: null
+regulation_source: "https://business.gov.nl/regulations/professional-qualifications/"
+summary:
+  en: "Many jobs in the Netherlands need no diploma at all: the employer decides. You can also start learning at any time: Dutch, reading and writing, and a first vocational course."
+  nl: "Voor veel banen in Nederland heb je helemaal geen diploma nodig: de werkgever beslist. Je kunt ook altijd beginnen met leren: Nederlands, lezen en schrijven, en een eerste beroepsopleiding."
+  ar: ""
+  ti: ""
+  so: ""
+language:
+  dutch_legal_minimum: null
+  legal_source: "https://business.gov.nl/regulations/professional-qualifications/"
+  dutch_in_practice:
+    en: ""
+    nl: ""
+    ar: ""
+    ti: ""
+    so: ""
+  english_ok: false
+  verified: true
+steps:
+- id: ls-work
+  order: 1
+  text:
+    en: "For jobs that are not regulated you don't need permission or a diploma. Under 'Other work you could do' below you'll find some of these jobs, each with its own steps."
+    nl: "Voor beroepen die niet gereglementeerd zijn heb je geen toestemming of diploma nodig. Onder 'Ander werk dat je kunt doen' hieronder vind je een paar van die banen, elk met eigen stappen."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://business.gov.nl/regulations/professional-qualifications/"
+  last_checked: '2026-12-01'
+  verified: true
+- id: ls-taalhuis
+  order: 2
+  text:
+    en: "Learn Dutch, reading, writing and computer skills at the library. Many libraries have a Taalhuis (or Digitaal Taalhuis) for adults, also for people who are learning Dutch. You don't need to be a library member."
+    nl: "Leer Nederlands, lezen, schrijven en computervaardigheden in de bibliotheek. Veel bibliotheken hebben een Taalhuis (of Digitaal Taalhuis) voor volwassenen, ook voor mensen die Nederlands leren. Je hoeft geen lid te zijn."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://www.kb.nl/en/over-ons/expertises/laaggeletterdheid"
+  last_checked: '2026-12-01'
+  verified: true
+- id: ls-entree
+  order: 3
+  text:
+    en: "Start an mbo entree course (level 1). You don't need any diploma for it, but you must be at least 16. It takes 1 year, with personal coaching. Afterwards you can work as an assistant or continue to mbo level 2."
+    nl: "Begin met een mbo-entreeopleiding (niveau 1). Daarvoor heb je geen diploma nodig, maar je moet minstens 16 jaar zijn. De opleiding duurt 1 jaar, met persoonlijke begeleiding. Daarna kun je werken als assistent of doorstromen naar mbo-niveau 2."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  link: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/middelbaar-beroepsonderwijs/uit-welke-mbo-opleidingen-kan-ik-kiezen"
+  source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/middelbaar-beroepsonderwijs/uit-welke-mbo-opleidingen-kan-ik-kiezen"
+  last_checked: '2026-12-01'
+  verified: true
+- id: ls-fees
+  order: 4
+  text:
+    en: "If you are 18 to 29, have a W or W2 document and can't pay, you can ask DUO to waive the mbo tuition fee (bol). You must apply yourself."
+    nl: "Ben je 18 tot 30 jaar, heb je een W- of W2-document en kun je het lesgeld niet betalen, dan kun je DUO vragen om vrijstelling van het mbo-lesgeld (bol). Je moet dit zelf aanvragen."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - procedure_under_6m
+  - procedure_6m_plus
+  - procedure_no_work
+  source: "https://duo.nl/particulier/lesgeld/asielzoeker-en-lesgeld.jsp"
+  last_checked: '2026-11-28'
+  verified: true
+- id: ls-zroute
+  order: 5
+  text:
+    en: "Once you have a residence permit you follow inburgering. For people with little or no schooling, or who can't read or write, there is the Z-route: at least 800 hours of Dutch lessons and 800 hours of taking part in society. The government is making it more focused on work."
+    nl: "Met een verblijfsvergunning ga je inburgeren. Voor mensen met weinig of geen scholing, of die niet kunnen lezen en schrijven, is er de Z-route: minstens 800 uur Nederlandse les en 800 uur meedoen in de samenleving. De overheid maakt die route meer gericht op werk."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - statushouder
+  links:
+  - "https://duo.nl/zakelijk/inburgering-ketenpartners/wet-inburgering-2021/leerbaarheidstoets-en-leerroutes/voorwaarden-z-route.jsp"
+  - "https://www.rijksoverheid.nl/actueel/nieuws/2025/10/16/meer-nederlands-op-de-werkvloer-bij-inburgering"
+  source: "https://duo.nl/zakelijk/inburgering-ketenpartners/wet-inburgering-2021/leerbaarheidstoets-en-leerroutes/voorwaarden-z-route.jsp"
+  last_checked: '2026-12-01'
+  verified: true
+alternatives:
+- cleaner
+- farm_worker
+- food_trades
+- retail
+interim: []
+review_due: '2027-06-01'

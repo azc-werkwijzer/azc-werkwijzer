@@ -150,7 +150,7 @@
     if (a.sit === "procedure" && !a.nw) return "no_work_group";
     if (!a.p) return "profession";
     if (!(prof && prof.route === "self_employed") && !a.biz) return "business";
-    if (!a.dip) return "diploma";
+    if (!a.dip && !(prof && prof.ask_diploma === false)) return "diploma";
     if (!prof && a.biz !== "yes" && a.dip !== "lost") {
       if (!a.reg) return "regulated";
       if (a.dip === "yes" && a.reg !== "yes" && !a.voc) return "vocational";
@@ -374,7 +374,10 @@
     // Steps
     var steps = (route.steps || []).slice().sort(byOrder).concat(prof ? (prof.steps || []).slice().sort(byOrder) : []);
     // A known profession has already been looked up, so skip the "is it regulated?" check.
-    if (prof) steps = steps.filter(function (s) { return s.id !== "check-regulated"; });
+    if (prof) {
+      var skip = ["check-regulated"].concat(prof.skip_route_steps || []);
+      steps = steps.filter(function (s) { return skip.indexOf(s.id) === -1; });
+    }
     var now = steps.filter(function (s) { return stageApplies(s.stages, sid); });
     var later = steps.filter(function (s) { return !stageApplies(s.stages, sid); });
     steps.forEach(function (s) { addContact(s.contact); });
