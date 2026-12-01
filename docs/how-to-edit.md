@@ -74,3 +74,12 @@ Extra dates to check: 1 January (BIG fees change on 1 January 2027), and wheneve
 ## Groups of professions
 
 Some files cover a group of jobs with the same advice: `food_trades.yaml` (chef, baker, butcher, fishmonger) and `technical_trades.yaml` (electrician, car mechanic, building). Where one job in a group has its own rule, such as the APK diploma for car inspections, the step says so at the start ("Car mechanics: …"). Add every job title people might type to `also_known_as`, so the search finds the group.
+
+## Little or no schooling
+
+`little_schooling.yaml` is not a profession but an option for people without a diploma. It has two extra lines:
+
+- `ask_diploma: false` skips the diploma question.
+- `skip_route_steps: [idw, translate]` hides the general steps about diplomas.
+
+You can use these two lines in other files too, but you rarely need to.

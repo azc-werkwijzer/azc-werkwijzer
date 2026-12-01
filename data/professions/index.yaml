@@ -2,6 +2,7 @@
 # Add a new profession file in this folder, then add its id (the file name without .yaml) here.
 # The order here is the order on the website.
 
+- little_schooling
 - big_health
 - teacher
 - it_professional
