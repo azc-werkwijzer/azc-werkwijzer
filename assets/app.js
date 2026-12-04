@@ -433,6 +433,17 @@
   function byOrder(a, b) { return (a.order || 0) - (b.order || 0); }
 
   // ---------- render ----------
+  // VISIT COUNTER (GoatCounter). Sends only a fixed name ("visit" or "plan"):
+  // never the answers, the language or the page address. No cookies.
+  // Each name is counted at most once per page load. Not counted on a test computer.
+  var COUNTER = "https://azc-werkwijzer.goatcounter.com/count";
+  var counted = {};
+  function count(name) {
+    if (counted[name] || !/\.github\.io$/.test(location.hostname)) return;
+    counted[name] = true;
+    new Image().src = COUNTER + "?p=" + encodeURIComponent(name) + "&e=true&rnd=" + Math.random().toString(36).slice(2);
+  }
+
   function render() {
     readHash();
     usedFallback = false;
@@ -451,7 +462,7 @@
     if (!answers.go) homeScreen(main);
     else {
       var q = nextQuestion();
-      if (q) questionScreen(main, q); else resultScreen(main);
+      if (q) questionScreen(main, q); else { resultScreen(main); count("plan"); }
     }
 
     var foot = $("foot");
@@ -471,6 +482,7 @@
     window.addEventListener("beforeprint", function () {
       Array.prototype.forEach.call(document.querySelectorAll("details"), function (d) { d.open = true; });
     });
+    count("visit");
     load().then(render).catch(function (err) {
       console.error(err);
       $("main").textContent = "The information could not be loaded. Please try again later.";

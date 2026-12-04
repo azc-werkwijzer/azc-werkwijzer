@@ -83,3 +83,12 @@ Some files cover a group of jobs with the same advice: `food_trades.yaml` (chef,
 - `skip_route_steps: [idw, translate]` hides the general steps about diplomas.
 
 You can use these two lines in other files too, but you rarely need to.
+
+## How many people use the site
+
+Sign in at https://azc-werkwijzer.goatcounter.com. It shows two counts:
+
+- **visit**: someone opened the website.
+- **plan**: someone answered all questions and saw their plan.
+
+Each is counted at most once each time someone opens the page. Nothing else is sent: no answers, no language, no IP address stored. The counter only runs on the live site, not when testing on your own computer.
