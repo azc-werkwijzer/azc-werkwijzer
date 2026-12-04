@@ -162,8 +162,8 @@ q_business:
   ti: ""
   so: ""
 q_diploma:
-  en: "Do you have your diploma, or a copy or photo of it?"
-  nl: "Heb je je diploma, of een kopie of foto ervan?"
+  en: "Do you have a diploma?"
+  nl: "Heb je een diploma?"
   ar: ""
   ti: ""
   so: ""
@@ -174,8 +174,8 @@ a_diploma_lost:
   ti: ""
   so: ""
 a_diploma_never:
-  en: "I never had a diploma for this work"
-  nl: "Ik heb nooit een diploma voor dit werk gehad"
+  en: "I don't have a diploma"
+  nl: "Ik heb geen diploma"
   ar: ""
   ti: ""
   so: ""
