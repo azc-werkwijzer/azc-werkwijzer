@@ -353,11 +353,14 @@
     main.appendChild(sit);
 
     // Route and profession
-    main.appendChild(uiEl("h2", "your_route"));
-    main.appendChild(h("div", { "class": "card" }, [tx("h3", route.name), tx("p", route.summary)]));
+    if (!(prof && prof.hide_route)) {
+      main.appendChild(uiEl("h2", "your_route"));
+      main.appendChild(h("div", { "class": "card" }, [tx("h3", route.name), tx("p", route.summary)]));
+    }
     if (prof) {
       main.appendChild(uiEl("h2", "your_profession"));
       var pk = [tx("h3", prof.name), tx("p", prof.summary)];
+      (prof.notes || []).forEach(function (n) { pk.push(tx("p", n)); });
       var lg = prof.language || {};
       pk.push(h("p", {}, [h("strong", { text: ui("dutch_level").text + ": " }), lg.dutch_legal_minimum ? h("span", { dir: "ltr", text: String(lg.dutch_legal_minimum) }) : ui("no_legal_level").text]));
       if (lg.dutch_in_practice && pick(lg.dutch_in_practice).text) pk.push(tx("p", lg.dutch_in_practice));
@@ -433,6 +436,17 @@
   function byOrder(a, b) { return (a.order || 0) - (b.order || 0); }
 
   // ---------- render ----------
+  // VISIT COUNTER (GoatCounter). Sends only a fixed name ("visit" or "plan"):
+  // never the answers, the language or the page address. No cookies.
+  // Each name is counted at most once per page load. Not counted on a test computer.
+  var COUNTER = "https://azc-werkwijzer.goatcounter.com/count";
+  var counted = {};
+  function count(name) {
+    if (counted[name] || !/\.github\.io$/.test(location.hostname)) return;
+    counted[name] = true;
+    new Image().src = COUNTER + "?p=" + encodeURIComponent(name) + "&e=true&rnd=" + Math.random().toString(36).slice(2);
+  }
+
   function render() {
     readHash();
     usedFallback = false;
@@ -451,7 +465,7 @@
     if (!answers.go) homeScreen(main);
     else {
       var q = nextQuestion();
-      if (q) questionScreen(main, q); else resultScreen(main);
+      if (q) questionScreen(main, q); else { resultScreen(main); count("plan"); }
     }
 
     var foot = $("foot");
@@ -471,6 +485,7 @@
     window.addEventListener("beforeprint", function () {
       Array.prototype.forEach.call(document.querySelectorAll("details"), function (d) { d.open = true; });
     });
+    count("visit");
     load().then(render).catch(function (err) {
       console.error(err);
       $("main").textContent = "The information could not be loaded. Please try again later.";

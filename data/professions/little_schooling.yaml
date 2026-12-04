@@ -7,6 +7,8 @@ route: unregulated
 ask_diploma: false
 # skip_route_steps: general route steps that are about a diploma, so not shown here.
 skip_route_steps: [idw, translate]
+# hide_route: true -> the "Your route" box is not shown for this option.
+hide_route: true
 name:
   en: I have little or no schooling
   nl: Ik heb weinig of geen opleiding
@@ -32,6 +34,18 @@ regulation_source: "https://business.gov.nl/regulations/professional-qualificati
 summary:
   en: "Many jobs in the Netherlands need no diploma at all: the employer decides. You can also start learning at any time: Dutch, reading and writing, and a first vocational course."
   nl: "Voor veel banen in Nederland heb je helemaal geen diploma nodig: de werkgever beslist. Je kunt ook altijd beginnen met leren: Nederlands, lezen en schrijven, en een eerste beroepsopleiding."
+  ar: ""
+  ti: ""
+  so: ""
+# notes: extra paragraphs shown under "Your profession".
+notes:
+- en: "What work experience do you have? Sometimes you don't need a diploma and can use the experience you have."
+  nl: "Wat voor werkervaring heb je? Soms is een diploma niet nodig en kan je gebruikmaken van de ervaring die je hebt."
+  ar: ""
+  ti: ""
+  so: ""
+- en: "It helps to make a list of the work you have done: what your tasks were exactly, how long you did the work and where."
+  nl: "Het is handig om een lijst te maken van wat voor werk je gedaan hebt, wat je taken precies waren, hoe lang je het werk deed en waar."
   ar: ""
   ti: ""
   so: ""

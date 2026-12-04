@@ -77,9 +77,20 @@ Some files cover a group of jobs with the same advice: `food_trades.yaml` (chef,
 
 ## Little or no schooling
 
-`little_schooling.yaml` is not a profession but an option for people without a diploma. It has two extra lines:
+`little_schooling.yaml` is not a profession but an option for people without a diploma. It has some extra lines:
 
 - `ask_diploma: false` skips the diploma question.
 - `skip_route_steps: [idw, translate]` hides the general steps about diplomas.
+- `hide_route: true` hides the "Your route" box.
+- `notes:` adds extra paragraphs under "Your profession", in every language.
 
 You can use these two lines in other files too, but you rarely need to.
+
+## How many people use the site
+
+Sign in at https://azc-werkwijzer.goatcounter.com. It shows two counts:
+
+- **visit**: someone opened the website.
+- **plan**: someone answered all questions and saw their plan.
+
+Each is counted at most once each time someone opens the page. Nothing else is sent: no answers, no language, no IP address stored. The counter only runs on the live site, not when testing on your own computer.
