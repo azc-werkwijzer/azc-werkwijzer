@@ -353,11 +353,14 @@
     main.appendChild(sit);
 
     // Route and profession
-    main.appendChild(uiEl("h2", "your_route"));
-    main.appendChild(h("div", { "class": "card" }, [tx("h3", route.name), tx("p", route.summary)]));
+    if (!(prof && prof.hide_route)) {
+      main.appendChild(uiEl("h2", "your_route"));
+      main.appendChild(h("div", { "class": "card" }, [tx("h3", route.name), tx("p", route.summary)]));
+    }
     if (prof) {
       main.appendChild(uiEl("h2", "your_profession"));
       var pk = [tx("h3", prof.name), tx("p", prof.summary)];
+      (prof.notes || []).forEach(function (n) { pk.push(tx("p", n)); });
       var lg = prof.language || {};
       pk.push(h("p", {}, [h("strong", { text: ui("dutch_level").text + ": " }), lg.dutch_legal_minimum ? h("span", { dir: "ltr", text: String(lg.dutch_legal_minimum) }) : ui("no_legal_level").text]));
       if (lg.dutch_in_practice && pick(lg.dutch_in_practice).text) pk.push(tx("p", lg.dutch_in_practice));
