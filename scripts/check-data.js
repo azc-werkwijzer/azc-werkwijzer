@@ -88,7 +88,13 @@ checkIds("routes.yaml", routes);
 checkIds("notes.yaml", notes);
 
 // ---- ui ----
-Object.keys(ui).forEach((k) => checkText("ui.yaml", k, ui[k]));
+Object.keys(ui).forEach((k) => {
+  if (k === "site_last_checked") {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(ui[k]))) err("ui.yaml", "site_last_checked: use a date like 2026-12-19, in quotes");
+    return;
+  }
+  checkText("ui.yaml", k, ui[k]);
+});
 
 // ---- stages ----
 const RIGHTS = [true, false, "with_twv", "with_declaration", "unknown"];
