@@ -39,3 +39,5 @@ This website gives general information, not legal advice. Rules change, especial
 ## Third-party code
 
 `assets/vendor/js-yaml.min.js` is [js-yaml](https://github.com/nodeca/js-yaml) 4.1.0, MIT licence (see `assets/vendor/js-yaml.LICENSE`). It is included in the repository so the site loads nothing from other websites.
+
+`assets/img/header.jpg` and `header-600.jpg`: photo by Marco Kaufmann on [Unsplash](https://unsplash.com/photos/yellow-hiking-signs-in-forest-0kbNh7XrJ7Q), [Unsplash License](https://unsplash.com/license) (free to use, credit not required but given in the footer). Cropped and compressed (16 KB and 8 KB) for phone data. The alt text is `header_image_alt` in `data/ui.yaml`.

@@ -15,6 +15,12 @@ intro:
   ar: ""
   ti: ""
   so: ""
+header_image_alt:
+  en: "Two yellow walking signs in a forest, pointing in different directions."
+  nl: "Twee gele wandelbordjes in een bos die verschillende kanten op wijzen."
+  ar: ""
+  ti: ""
+  so: ""
 privacy_short:
   en: "No login. Your answers stay on your phone: nothing is saved or sent."
   nl: "Geen account nodig. Je antwoorden blijven op je telefoon: er wordt niets opgeslagen of verstuurd."
@@ -412,6 +418,12 @@ disclaimer:
 privacy_long:
   en: "This website has no login, no cookies and no tracking, and it does not store your answers. It is hosted on GitHub Pages; GitHub logs visitors' IP addresses for security. We count how often the website is used with GoatCounter. It only counts visits and finished plans, not your answers, and it does not store IP addresses."
   nl: "Deze website heeft geen account, geen cookies en geen tracking, en slaat je antwoorden niet op. De site staat op GitHub Pages; GitHub legt IP-adressen van bezoekers vast voor beveiliging. We tellen met GoatCounter hoe vaak de website wordt gebruikt. Het telt alleen bezoeken en afgeronde plannen, niet je antwoorden, en slaat geen IP-adressen op."
+  ar: ""
+  ti: ""
+  so: ""
+photo_credit:
+  en: "Photo:"
+  nl: "Foto:"
   ar: ""
   ti: ""
   so: ""

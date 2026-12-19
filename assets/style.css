@@ -54,6 +54,7 @@ a { color: var(--accent); }
 
 main { padding-top: 20px; padding-bottom: 32px; }
 main:focus { outline: none; }
+.hero { display: block; width: 100%; height: auto; border-radius: 12px; margin: 0 0 14px; background: #1f2a22; }
 h1 { font-size: 1.6rem; line-height: 1.25; margin: 0.2em 0 0.5em; }
 h2 { font-size: 1.2rem; margin: 1.6em 0 0.5em; }
 h3 { font-size: 1.05rem; margin: 0 0 0.3em; }
@@ -116,7 +117,7 @@ details.later > summary { cursor: pointer; font-weight: 600; padding: 10px 0; }
 .foot { border-top: 1px solid var(--line); padding-top: 16px; padding-bottom: 40px; color: var(--muted); font-size: 0.88rem; }
 
 @media print {
-  .top, .actions, .foot .no-print, .lang-buttons { display: none !important; }
+  .top, .actions, .foot .no-print, .lang-buttons, .hero { display: none !important; }
   body { background: #fff; color: #000; font-size: 12pt; }
   .card { break-inside: avoid; border-color: #999; }
   a { color: #000; }
