@@ -261,7 +261,6 @@
     main.appendChild(img);
     main.appendChild(uiEl("h1", "site_title"));
     main.appendChild(uiEl("p", "about"));
-    main.appendChild(uiEl("p", "intro"));
     main.appendChild(uiEl("p", "privacy_short", { "class": "notice" }));
     if (DATA.ui.site_last_checked) {
       main.appendChild(uiEl("p", "last_checked_note", { "class": "notice" }, { date: fmtDate(String(DATA.ui.site_last_checked)) }));
