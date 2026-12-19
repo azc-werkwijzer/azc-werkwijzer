@@ -78,11 +78,14 @@ const contacts = load("contacts.yaml") || [];
 const routes = load("routes.yaml") || [];
 const interim = load("interim.yaml") || [];
 const index = load("professions/index.yaml") || [];
+const notes = load("notes.yaml") || [];
+const SECTIONS = ["bsn", "work_rules"];
 
 const stageIds = checkIds("stages.yaml", stages);
 const contactIds = checkIds("contacts.yaml", contacts);
 const interimIds = checkIds("interim.yaml", interim);
 checkIds("routes.yaml", routes);
+checkIds("notes.yaml", notes);
 
 // ---- ui ----
 Object.keys(ui).forEach((k) => checkText("ui.yaml", k, ui[k]));
@@ -120,6 +123,7 @@ function checkSteps(file, steps) {
     if (!Array.isArray(s.stages) || !s.stages.length) err(file, `${w}: "stages" should be [all] or a list of stage ids`);
     else s.stages.forEach((st) => { if (st !== "all" && !stageIds.has(st)) err(file, `${w}: unknown stage "${st}"`); });
     if (s.contact && !contactIds.has(s.contact)) err(file, `${w}: unknown contact "${s.contact}"`);
+    if (s.routes !== undefined && (!Array.isArray(s.routes) || s.routes.some((r) => !ROUTES.includes(r)))) err(file, `${w}: "routes" should be a list of route ids (${ROUTES.join(", ")})`);
     if (s.cost) {
       if (typeof s.cost.amount_eur !== "number") err(file, `${w}: cost amount_eur should be a number, like 148.83`);
       if (s.cost.note) checkText(file, w + " cost note", s.cost.note);
@@ -143,6 +147,16 @@ interim.forEach((it) => {
   if (it.contact && !contactIds.has(it.contact)) err("interim.yaml", `${it.id}: unknown contact "${it.contact}"`);
   (it.stages || []).forEach((st) => { if (!stageIds.has(st)) err("interim.yaml", `${it.id}: unknown stage "${st}"`); });
   if (it.source !== undefined || it.verified !== undefined) checkFact("interim.yaml", it.id, it);
+});
+
+// ---- notes (good to know) ----
+notes.forEach((n) => {
+  if (!SECTIONS.includes(n.section)) err("notes.yaml", `${n.id}: section should be one of ${SECTIONS.join(", ")}`);
+  checkText("notes.yaml", n.id, n.text);
+  if (!Array.isArray(n.stages) || !n.stages.length) err("notes.yaml", `${n.id}: "stages" should be [all] or a list of stage ids`);
+  else n.stages.forEach((st) => { if (st !== "all" && !stageIds.has(st)) err("notes.yaml", `${n.id}: unknown stage "${st}"`); });
+  if (n.contact && !contactIds.has(n.contact)) err("notes.yaml", `${n.id}: unknown contact "${n.contact}"`);
+  checkFact("notes.yaml", n.id, n);
 });
 
 // ---- professions ----

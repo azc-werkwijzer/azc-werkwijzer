@@ -71,6 +71,14 @@ Once a month, GitHub opens an issue if links are broken or facts are more than s
 
 Extra dates to check: 1 January (BIG fees change on 1 January 2027), and whenever the rules on asylum seekers and work change.
 
+## A step for one route only
+
+A profession step with `routes: [self_employed]` only shows when the visitor is on that route. `it_professional.yaml` uses this to show the IDW diploma evaluation to IT people who start their own business (the unregulated route already has an IDW step).
+
+## Good to know: BSN and exceptions
+
+`data/notes.yaml` holds short facts shown under "Your situation". Each has a `section` (`bsn` or `work_rules`), `stages` (who sees it) and a source, like a step. The section headings are `notes_bsn` and `notes_work_rules` in `ui.yaml`.
+
 ## Groups of professions
 
 Some files cover a group of jobs with the same advice: `food_trades.yaml` (chef, baker, butcher, fishmonger) and `technical_trades.yaml` (electrician, car mechanic, building). Where one job in a group has its own rule, such as the APK diploma for car inspections, the step says so at the start ("Car mechanics: …"). Add every job title people might type to `also_known_as`, so the search finds the group.

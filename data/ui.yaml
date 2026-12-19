@@ -421,3 +421,15 @@ loading_error:
   ar: ""
   ti: ""
   so: ""
+notes_bsn:
+  en: "Your BSN"
+  nl: "Je BSN"
+  ar: ""
+  ti: ""
+  so: ""
+notes_work_rules:
+  en: "Exceptions to the work rules"
+  nl: "Uitzonderingen op de werkregels"
+  ar: ""
+  ti: ""
+  so: ""

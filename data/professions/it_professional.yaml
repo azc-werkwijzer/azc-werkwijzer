@@ -29,12 +29,12 @@ language:
   dutch_legal_minimum: null
   legal_source: "https://www.nederlandwereldwijd.nl/buitenlands-diploma-in-nederland/beroepserkenning-beschermd-beroep"
   dutch_in_practice:
-    en: ""
-    nl: ""
+    en: "Some international IT companies work in English, but at many IT companies in the Netherlands Dutch is still the working language. Check the job advert."
+    nl: "Sommige internationale IT-bedrijven werken in het Engels, maar bij veel IT-bedrijven in Nederland is Nederlands nog steeds de voertaal. Kijk in de vacature."
     ar: ""
     ti: ""
     so: ""
-  english_ok: true
+  english_ok: false
   verified: false
 steps:
 - id: it-network
@@ -55,8 +55,8 @@ steps:
 - id: it-freelance
   order: 2
   text:
-    en: "Freelance IT work is possible after 6 months in the procedure, but only if each client applies for a work permit (TWV) for you. In practice that's hard."
-    nl: "Freelance IT-werk kan na 6 maanden in de procedure, maar alleen als elke opdrachtgever een TWV voor je aanvraagt. In de praktijk is dat lastig."
+    en: "Freelance IT work is possible after 6 months in the procedure. You register with KvK, and each client must apply for a work permit (TWV) for you. In practice that's hard."
+    nl: "Freelance IT-werk kan na 6 maanden in de procedure. Je schrijft je in bij de KvK, en elke opdrachtgever moet een TWV voor je aanvragen. In de praktijk is dat lastig."
     ar: ""
     ti: ""
     so: ""
@@ -65,6 +65,31 @@ steps:
   source: "https://www.uwv.nl/nl/werkvergunning/asielzoeker"
   last_checked: '2026-11-28'
   verified: true
+- id: idw
+  order: 3
+  routes:
+  - self_employed
+  text:
+    en: "Want to work for an employer or for clients? Get your diploma evaluated by IDW. The result is advice, not a legal decision, but it helps them understand your level."
+    nl: "Wil je voor een werkgever of voor opdrachtgevers werken? Laat je diploma waarderen door IDW. Dat is een advies, geen juridische beslissing, maar het helpt hen je niveau te begrijpen."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  contact: idw
+  cost:
+    amount_eur: 148.83
+    note:
+      en: Per diploma. Free once if you have a letter from DUO about inburgering (you get this after your residence permit).
+      nl: Per diploma. Eén keer gratis als je een brief van DUO over inburgering hebt (die krijg je na je verblijfsvergunning).
+      ar: ""
+      ti: ""
+      so: ""
+  source: "https://www.nederlandwereldwijd.nl/buitenlands-diploma-in-nederland/diplomawaardering-werk"
+  last_checked: '2026-12-19'
+  verified: false
+  verify_note: Whether people still in the asylum procedure can apply is not stated. Ask COA.
 alternatives:
 - it_helpdesk
 interim:

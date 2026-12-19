@@ -9,14 +9,15 @@
 - id: volunteer_general
   kind: volunteer
   text:
-    en: "Volunteering is allowed from day one, if the organisation has a volunteer declaration (vrijwilligersverklaring) from UWV. The organisation must be non-profit and the work mostly unpaid. A declaration lasts 3 years."
-    nl: "Vrijwilligerswerk mag vanaf de eerste dag, als de organisatie een vrijwilligersverklaring van UWV heeft. De organisatie moet zonder winstoogmerk zijn en het werk grotendeels onbetaald. Een verklaring is 3 jaar geldig."
+    en: "Volunteering is allowed from day one, if the organisation has a volunteer declaration (vrijwilligersverklaring) from UWV. The organisation must be non-profit and the work mostly unpaid. A declaration lasts 3 years. If the organisation asks for a certificate of good conduct (VOG), you can apply to Justis for a VOG as a non-resident (niet-ingezetene). It costs EUR 41.35."
+    nl: "Vrijwilligerswerk mag vanaf de eerste dag, als de organisatie een vrijwilligersverklaring van UWV heeft. De organisatie moet zonder winstoogmerk zijn en het werk grotendeels onbetaald. Een verklaring is 3 jaar geldig. Vraagt de organisatie om een verklaring omtrent het gedrag (VOG)? Dan kun je bij Justis een VOG aanvragen als niet-ingezetene. Dat kost 41,35 euro."
     ar: ""
     ti: ""
     so: ""
   general: true
+  link: "https://www.justis.nl/producten/verklaring-omtrent-het-gedrag-vog/ik-heb-een-vog-nodig/een-vog-aanvragen-als-niet-ingezetene"
   source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-vrijwilligerswerk-doen"
-  last_checked: '2026-11-28'
+  last_checked: '2026-12-19'
   verified: true
 - id: casual_work
   kind: paid
