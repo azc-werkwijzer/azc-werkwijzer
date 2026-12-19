@@ -254,7 +254,7 @@
   // ---------- home ----------
   function homeScreen(main) {
     main.appendChild(uiEl("h1", "site_title"));
-    main.appendChild(uiEl("p", "intro"));
+    main.appendChild(uiEl("p", "about"));
     main.appendChild(uiEl("p", "privacy_short", { "class": "notice" }));
     if (DATA.ui.site_last_checked) {
       main.appendChild(uiEl("p", "last_checked_note", { "class": "notice" }, { date: fmtDate(String(DATA.ui.site_last_checked)) }));
@@ -495,6 +495,7 @@
     foot.textContent = "";
     foot.appendChild(uiEl("p", "disclaimer"));
     foot.appendChild(uiEl("p", "privacy_long"));
+    foot.appendChild(uiEl("p", "about_volunteer"));
 
     if (usedFallback) main.insertBefore(uiEl("p", "not_translated", { "class": "notice" }), main.firstChild);
     window.scrollTo(0, 0);
