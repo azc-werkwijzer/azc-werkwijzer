@@ -254,6 +254,7 @@
   // ---------- home ----------
   function homeScreen(main) {
     main.appendChild(uiEl("h1", "site_title"));
+    main.appendChild(uiEl("p", "about"));
     main.appendChild(uiEl("p", "intro"));
     main.appendChild(uiEl("p", "privacy_short", { "class": "notice" }));
     if (DATA.ui.site_last_checked) {
