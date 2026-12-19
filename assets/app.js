@@ -496,6 +496,7 @@
     foot.textContent = "";
     foot.appendChild(uiEl("p", "disclaimer"));
     foot.appendChild(uiEl("p", "privacy_long"));
+    foot.appendChild(uiEl("p", "about_volunteer"));
 
     if (usedFallback) main.insertBefore(uiEl("p", "not_translated", { "class": "notice" }), main.firstChild);
     window.scrollTo(0, 0);
