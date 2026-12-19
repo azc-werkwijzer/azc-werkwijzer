@@ -6,8 +6,8 @@
 id: big_health
 route: regulated
 name:
-  en: "Doctor, dentist, psychologist or another health profession"
-  nl: "Arts, tandarts, psycholoog of een ander zorgberoep"
+  en: "Doctor, dentist, psychologist or another health profession (nurse or care worker? Choose that option)"
+  nl: "Arts, tandarts, psycholoog of een ander zorgberoep (verpleegkundige of zorgmedewerker? Kies dan die optie)"
   ar: ""
   ti: ""
   so: ""
