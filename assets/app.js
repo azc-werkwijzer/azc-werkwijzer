@@ -260,8 +260,12 @@
     if (alt.lang !== lang) img.lang = alt.lang;
     main.appendChild(img);
     main.appendChild(uiEl("h1", "site_title"));
+    main.appendChild(uiEl("p", "about"));
     main.appendChild(uiEl("p", "intro"));
     main.appendChild(uiEl("p", "privacy_short", { "class": "notice" }));
+    if (DATA.ui.site_last_checked) {
+      main.appendChild(uiEl("p", "last_checked_note", { "class": "notice" }, { date: fmtDate(String(DATA.ui.site_last_checked)) }));
+    }
     main.appendChild(uiEl("h2", "choose_language"));
     var names = { en: "English", nl: "Nederlands", ar: "العربية", ti: "ትግርኛ", so: "Soomaali" };
     main.appendChild(h("div", { "class": "lang-buttons" }, LANGS.map(function (l) {
@@ -498,6 +502,7 @@
     foot.textContent = "";
     foot.appendChild(uiEl("p", "disclaimer"));
     foot.appendChild(uiEl("p", "privacy_long"));
+    foot.appendChild(uiEl("p", "about_volunteer"));
     var credit = uiEl("p", "photo_credit", { "class": "no-print" });
     credit.appendChild(document.createTextNode(" "));
     credit.appendChild(h("a", { href: "https://unsplash.com/photos/yellow-hiking-signs-in-forest-0kbNh7XrJ7Q", rel: "noopener", text: "Marco Kaufmann / Unsplash" }));
