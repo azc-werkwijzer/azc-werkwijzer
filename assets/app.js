@@ -125,8 +125,10 @@
   function load() {
     return Promise.all([
       loadYaml("data/ui.yaml"), loadYaml("data/stages.yaml"), loadYaml("data/routes.yaml"),
-      loadYaml("data/contacts.yaml"), loadYaml("data/interim.yaml"), loadYaml("data/professions/index.yaml")
+      loadYaml("data/contacts.yaml"), loadYaml("data/interim.yaml"), loadYaml("data/professions/index.yaml"),
+      loadYaml("data/notes.yaml")
     ]).then(function (r) {
+      DATA.notes = r[6] || [];
       DATA.ui = r[0];
       DATA.stages = byId(r[1]);
       DATA.routes = byId(r[2]);
@@ -293,6 +295,12 @@
     }));
   }
 
+  function linksBlock(s) {
+    var links = (s.links || (s.link ? [s.link] : []));
+    if (!links.length) return null;
+    return h("div", { "class": "more" }, links.map(function (u) { return h("span", {}, [extLink(u, ui("more_info").text + " (" + host(u) + ")"), " "]); }));
+  }
+
   function stepCard(s, showTags) {
     var kids = [tx("p", s.text)];
     if (showTags) kids.push(stageTags(s.stages));
@@ -302,8 +310,7 @@
       if (s.cost.note) { c.appendChild(document.createTextNode(" · ")); c.appendChild(tx("span", s.cost.note)); }
       kids.push(c);
     }
-    var links = (s.links || (s.link ? [s.link] : []));
-    if (links.length) kids.push(h("div", { "class": "more" }, links.map(function (u) { return h("span", {}, [extLink(u, ui("more_info").text + " (" + host(u) + ")"), " "]); })));
+    kids.push(linksBlock(s));
     if (s.contact && DATA.contacts[s.contact]) kids.push(h("div", { "class": "meta" }, ["→ " + DATA.contacts[s.contact].name]));
     return h("li", { "class": "card" }, kids.concat(factMeta(s)));
   }
@@ -352,6 +359,17 @@
     if (answers.nw === "unknown") sit.appendChild(h("div", { "class": "warn" }, [uiEl("p", "warning_no_work_group")]));
     main.appendChild(sit);
 
+    // Good to know (BSN, exceptions to the work rules)
+    ["bsn", "work_rules"].forEach(function (sec) {
+      var notes = DATA.notes.filter(function (n) { return n.section === sec && stageApplies(n.stages, sid); });
+      if (!notes.length) return;
+      main.appendChild(uiEl("h2", "notes_" + sec));
+      notes.forEach(function (n) {
+        addContact(n.contact);
+        main.appendChild(h("div", { "class": "card" }, [tx("p", n.text), showTags ? stageTags(n.stages) : null, linksBlock(n)].concat(factMeta(n))));
+      });
+    });
+
     // Route and profession
     if (!(prof && prof.hide_route)) {
       main.appendChild(uiEl("h2", "your_route"));
@@ -375,7 +393,9 @@
     }
 
     // Steps
-    var steps = (route.steps || []).slice().sort(byOrder).concat(prof ? (prof.steps || []).slice().sort(byOrder) : []);
+    // A profession step with "routes" only shows on those routes.
+    var profSteps = prof ? (prof.steps || []).filter(function (s) { return !s.routes || s.routes.indexOf(rid) >= 0; }) : [];
+    var steps = (route.steps || []).slice().sort(byOrder).concat(profSteps.sort(byOrder));
     // A known profession has already been looked up, so skip the "is it regulated?" check.
     if (prof) {
       var skip = ["check-regulated"].concat(prof.skip_route_steps || []);
@@ -416,7 +436,7 @@
       main.appendChild(uiEl("h2", "while_you_wait"));
       interim.forEach(function (it) {
         addContact(it.contact);
-        main.appendChild(h("div", { "class": "card" }, [tx("p", it.text), showTags ? stageTags(it.stages) : null].concat(factMeta(it))));
+        main.appendChild(h("div", { "class": "card" }, [tx("p", it.text), showTags ? stageTags(it.stages) : null, linksBlock(it)].concat(factMeta(it))));
       });
     }
 

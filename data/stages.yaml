@@ -15,13 +15,13 @@
   volunteering: with_declaration
   self_employed: false
   note:
-    en: "You may not do paid work yet, apart from small jobs inside the azc (at most 25 hours a week and EUR 14 a week). You may volunteer from day one, if the organisation has a volunteer declaration (vrijwilligersverklaring) from UWV."
-    nl: "Je mag nog geen betaald werk doen, behalve kleine klusjes in het azc (maximaal 25 uur per week en 14 euro per week). Vrijwilligerswerk mag vanaf de eerste dag, als de organisatie een vrijwilligersverklaring van UWV heeft."
+    en: "You may not do paid work yet, apart from small jobs at your COA location, such as cleaning or garden work (zelfwerkzaamheid). For that you get EUR 0.76 to EUR 1.53 an hour, at most EUR 18.30 a week, for at most 25 hours a week. You may volunteer from day one, if the organisation has a volunteer declaration (vrijwilligersverklaring) from UWV."
+    nl: "Je mag nog geen betaald werk doen, behalve klusjes op je COA-locatie, zoals schoonmaken of tuinonderhoud (zelfwerkzaamheid). Daarvoor krijg je 0,76 tot 1,53 euro per uur, maximaal 18,30 euro per week, voor maximaal 25 uur per week. Vrijwilligerswerk mag vanaf de eerste dag, als de organisatie een vrijwilligersverklaring van UWV heeft."
     ar: ""
     ti: ""
     so: ""
-  source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-werken"
-  last_checked: '2026-11-28'
+  source: "COA (Rva 2005, amounts from 29 June 2026), shared by the project's COA contact"
+  last_checked: '2026-12-19'
   verified: true
 - id: procedure_6m_plus
   label:
@@ -34,8 +34,8 @@
   volunteering: with_declaration
   self_employed: with_twv
   note:
-    en: "You may do paid work, but your employer must first get a work permit (TWV) for you from UWV. UWV decides within 5 weeks. You may also work as self-employed (zzp): then each client applies for the TWV. If you live in COA housing, you pay part of what you earn to COA."
-    nl: "Je mag betaald werk doen, maar je werkgever moet eerst een tewerkstellingsvergunning (TWV) voor je aanvragen bij UWV. UWV beslist binnen 5 weken. Je mag ook als zelfstandige (zzp) werken: dan vraagt elke opdrachtgever de TWV aan. Woon je bij het COA, dan betaal je een deel van wat je verdient aan het COA."
+    en: "You may do paid work, but your employer must first get a work permit (TWV) for you from UWV. UWV decides within 5 weeks. You may also work as self-employed (zzp): then you register with KvK and each client applies for the TWV. If you live in COA housing, you pay part of what you earn to COA."
+    nl: "Je mag betaald werk doen, maar je werkgever moet eerst een tewerkstellingsvergunning (TWV) voor je aanvragen bij UWV. UWV beslist binnen 5 weken. Je mag ook als zelfstandige (zzp) werken: dan schrijf je je in bij de KvK en vraagt elke opdrachtgever de TWV aan. Woon je bij het COA, dan betaal je een deel van wat je verdient aan het COA."
     ar: ""
     ti: ""
     so: ""

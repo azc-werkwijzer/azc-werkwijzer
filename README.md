@@ -21,6 +21,7 @@ Languages: English, Dutch, Arabic, Tigrinya and Somali. Arabic, Tigrinya and Som
 | `data/routes.yaml` | The five routes and their general steps |
 | `data/professions/` | One file per profession, plus `index.yaml`, the list shown on the site |
 | `data/interim.yaml` | Volunteering, learning and alternative work while you wait |
+| `data/notes.yaml` | "Good to know" facts under Your situation: the BSN and exceptions to the work rules |
 | `data/contacts.yaml` | Every organisation once: website, phone, email, opening hours |
 | `data/ui.yaml` | Buttons, questions and headings in all five languages |
 

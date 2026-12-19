@@ -1,0 +1,98 @@
+# GOOD TO KNOW
+# Short facts shown under "Your situation", grouped by section.
+# section: bsn | work_rules (the heading comes from ui.yaml: notes_<section>)
+# stages: which visitors see it (stage ids from stages.yaml, or [all]).
+# Every fact has a source, last_checked and verified, like the steps.
+
+- id: bsn_needed
+  section: bsn
+  text:
+    en: "You need a BSN (citizen service number) before you can start paid work, also after 6 months in the procedure. Your employer can already apply for the work permit (TWV) before you have a BSN."
+    nl: "Je hebt een BSN (burgerservicenummer) nodig voordat je betaald werk kunt beginnen, ook na 6 maanden in de procedure. Je werkgever kan de tewerkstellingsvergunning (TWV) al aanvragen voordat je een BSN hebt."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - procedure_under_6m
+  - procedure_6m_plus
+  links:
+  - "https://www.mycoa.nl/nl/meedoen/betaald-werken/"
+  - "https://www.uwv.nl/nl/werkvergunning/asielzoeker"
+  source: "mycoa.nl (Betaald werken) and UWV factsheet 'Werkvergunningen voor asielzoekers', shared by the project's COA contact"
+  last_checked: '2026-12-19'
+  verified: true
+- id: bsn_who_invites
+  section: bsn
+  text:
+    en: "You get a BSN when you are registered in the BRP (the Personal Records Database). COA can't make this appointment for you. The BRP-straat decides who is invited, partly using information from the IND. The IND must have established your identity first."
+    nl: "Je krijgt een BSN als je bent ingeschreven in de BRP (Basisregistratie Personen). Het COA kan deze afspraak niet voor je maken. De BRP-straat bepaalt wie wordt uitgenodigd, onder andere met informatie van de IND. De IND moet eerst je identiteit hebben vastgesteld."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - procedure_under_6m
+  - procedure_6m_plus
+  - procedure_no_work
+  - statushouder
+  link: "https://www.mycoa.nl/nl/mijn-toekomst/basisregistratie-personen-brp"
+  source: "mycoa.nl (Basisregistratie Personen) and the project's COA contact"
+  last_checked: '2026-12-19'
+  verified: true
+- id: bsn_priority
+  section: bsn
+  text:
+    en: "Found a job, but no BSN yet? Then you can get priority. Once UWV has confirmed it received your employer's TWV application, ask a COA staff member to request an urgent BSN appointment (spoedafspraak)."
+    nl: "Werk gevonden, maar nog geen BSN? Dan kun je voorrang krijgen. Zodra UWV de ontvangst van de TWV-aanvraag van je werkgever heeft bevestigd, vraag je een COA-medewerker om een spoedafspraak voor je BSN aan te vragen."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - procedure_under_6m
+  - procedure_6m_plus
+  contact: coa
+  source: "UWV factsheet 'Werkvergunningen voor asielzoekers', VluchtelingenWerk flyer 'Werkvergunning asielzoeker' (2025) and mycoa.nl, shared by the project's COA contact"
+  last_checked: '2026-12-19'
+  verified: true
+- id: bsn_priority_permit
+  section: bsn
+  text:
+    en: "Do you have a residence permit and have you found work, but no BSN yet? Then you can get priority to register. Ask a COA staff member."
+    nl: "Heb je een verblijfsvergunning en heb je werk gevonden, maar nog geen BSN? Dan kun je voorrang krijgen om je in te schrijven. Vraag het aan een COA-medewerker."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - statushouder
+  contact: coa
+  link: "https://www.mycoa.nl/nl/mijn-toekomst/basisregistratie-personen-brp"
+  source: "mycoa.nl (Basisregistratie Personen), quoted by the project's COA contact"
+  last_checked: '2026-12-19'
+  verified: true
+- id: dublin_before_june
+  section: work_rules
+  text:
+    en: "Did the IND say before 12 June 2026 that another EU country must handle your application (Dublin, now called the AMbV procedure)? Then the special rules for asylum seekers don't apply to you. An employer can still apply for a TWV under the stricter rules for other non-EU workers, but in practice UWV does not issue it."
+    nl: "Heeft de IND vóór 12 juni 2026 gezegd dat een ander EU-land je aanvraag moet behandelen (Dublin, nu de AMbV-procedure)? Dan gelden de regels voor asielzoekers niet voor jou. Een werkgever kan nog wel een TWV aanvragen volgens de strengere regels voor andere werknemers van buiten de EU, maar in de praktijk geeft UWV die niet af."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - procedure_under_6m
+  - procedure_6m_plus
+  source: "The project's COA contact"
+  last_checked: '2026-12-19'
+  verified: true
+- id: refused
+  section: work_rules
+  text:
+    en: "Has your asylum application been finally refused (uitgeprocedeerd)? Then UWV does not issue a TWV, and you may not do paid work."
+    nl: "Is je asielaanvraag definitief afgewezen (ben je uitgeprocedeerd)? Dan geeft UWV geen TWV af en mag je geen betaald werk doen."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - procedure_under_6m
+  - procedure_6m_plus
+  source: "The project's COA contact"
+  last_checked: '2026-12-19'
+  verified: true

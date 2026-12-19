@@ -46,8 +46,22 @@
     source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-werken"
     last_checked: '2026-11-30'
     verified: true
-  - id: brp
+  - id: kvk-asylum
     order: 3
+    text:
+      en: "As self-employed you must register with KvK. You can do this as an asylum seeker. You need a valid ID (your W-document) and a COA statement that you live in an azc. You may use the azc address as your business's visiting address."
+      nl: "Als zelfstandige moet je je inschrijven bij de KvK. Dat kan ook als asielzoeker. Je hebt een geldig identiteitsbewijs nodig (je W-document) en een verklaring van het COA dat je in een azc woont. Je mag het adres van het azc gebruiken als bezoekadres van je bedrijf."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - procedure_6m_plus
+    contact: kvk
+    source: "KvK's answer by email (April 2025), shared by the project's COA contact"
+    last_checked: '2026-12-19'
+    verified: true
+  - id: brp
+    order: 4
     text:
       en: Register at your address with the municipality (BRP). You get a BSN automatically. Then apply for DigiD.
       nl: Schrijf je in op je adres bij de gemeente (BRP). Je krijgt dan automatisch een BSN. Vraag daarna DigiD aan.
@@ -60,7 +74,7 @@
     last_checked: '2026-11-28'
     verified: true
   - id: business-address
-    order: 4
+    order: 5
     text:
       en: "Arrange a business address. Living in a COA location or with a host family? Ask them for permission first. You can't run a shop from a home address."
       nl: Regel een bedrijfsadres. Woon je op een COA-locatie of bij een gastgezin? Vraag dan eerst toestemming. Een winkel kan niet vanuit een woonadres.
@@ -73,7 +87,7 @@
     last_checked: '2026-11-28'
     verified: true
   - id: kvk
-    order: 5
+    order: 6
     text:
       en: "Register with KvK online, usually as an eenmanszaak (sole trader: you are personally liable). Go to the KvK appointment to get your KvK number. Your VAT number follows within about 2 weeks."
       nl: "Schrijf je online in bij de KvK, meestal als eenmanszaak (je bent zelf aansprakelijk). Ga naar de afspraak bij de KvK voor je KvK-nummer. Je btw-nummer volgt binnen ongeveer 2 weken."
@@ -88,7 +102,7 @@
     verified: false
     verify_note: KvK registration fee is not stated on that page.
   - id: rules
-    order: 6
+    order: 7
     text:
       en: "Check the rules for your trade on business.gov.nl, the government's English website for entrepreneurs."
       nl: Bekijk de regels voor jouw vak op ondernemersplein.nl (of business.gov.nl in het Engels).
