@@ -15,6 +15,14 @@ intro:
   ar: ""
   ti: ""
   so: ""
+# DATE OF THE LAST CHECK. Change this date (year-month-day) every time you have checked the whole site.
+site_last_checked: "2026-12-19"
+last_checked_note:
+  en: "Last checked for accuracy and updates on {date}. The information can still contain errors."
+  nl: "Laatst gecontroleerd op juistheid en updates op {date}. De informatie kan toch nog fouten bevatten."
+  ar: ""
+  ti: ""
+  so: ""
 privacy_short:
   en: "No login. Your answers stay on your phone: nothing is saved or sent."
   nl: "Geen account nodig. Je antwoorden blijven op je telefoon: er wordt niets opgeslagen of verstuurd."

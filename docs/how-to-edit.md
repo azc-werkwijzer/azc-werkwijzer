@@ -69,6 +69,8 @@ Once a month, GitHub opens an issue if links are broken or facts are more than s
 2. Update the fact and set `last_checked` to today.
 3. Anything you can't confirm: set `verified: false` and write why in `verify_note`.
 
+When you have checked the whole site, change `site_last_checked` at the top of `data/ui.yaml` to today's date (for example `"2026-12-19"`, with the quotes). The start screen shows this date.
+
 Extra dates to check: 1 January (BIG fees change on 1 January 2027), and whenever the rules on asylum seekers and work change.
 
 ## A step for one route only
