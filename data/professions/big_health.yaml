@@ -1,4 +1,4 @@
-# PROFESSION GROUP: BIG health professions (doctor, dentist, psychologist and others)
+# PROFESSION GROUP: BIG health professions (doctor, dentist, psychologist and others; label says "ander zorgberoep")
 # route: regulated | unregulated | vocational | self_employed | no_diploma
 # Only list steps that are extra to the route; the route's own steps are shown first.
 # Steps for one profession start with its name ("Doctors and dentists: ...").
@@ -6,8 +6,8 @@
 id: big_health
 route: regulated
 name:
-  en: "Doctor, dentist, psychologist and other BIG health professions"
-  nl: "Arts, tandarts, psycholoog en andere BIG-beroepen"
+  en: "Doctor, dentist, psychologist or another health profession (nurse or care worker? Choose that option)"
+  nl: "Arts, tandarts, psycholoog of een ander zorgberoep (verpleegkundige of zorgmedewerker? Kies dan die optie)"
   ar: ""
   ti: ""
   so: ""
@@ -54,6 +54,21 @@ language:
   english_ok: false
   verified: true
 steps:
+- id: big-what-is
+  order: 0
+  text:
+    en: "What is the BIG register? It is the official, public Dutch register of health care workers. Eleven professions are in it: doctor, dentist, pharmacist, health psychologist, psychotherapist, physiotherapist, midwife, nurse, physician assistant, orthopedagoog-generalist and clinical technologist. You may only use these job titles once you are registered. Registration shows you have a recognised diploma, and you then fall under the disciplinary rules for health care. You re-register every 5 years. Is your profession not on this list? Then there is no BIG procedure for it."
+    nl: "Wat is het BIG-register? Dat is het officiële, openbare register van zorgverleners in Nederland. Er staan elf beroepen in: arts, tandarts, apotheker, gezondheidszorgpsycholoog, psychotherapeut, fysiotherapeut, verloskundige, verpleegkundige, physician assistant, orthopedagoog-generalist en klinisch technoloog. Je mag deze beroepstitels pas gebruiken als je ingeschreven bent. Inschrijving laat zien dat je een erkend diploma hebt, en je valt dan onder het tuchtrecht voor de zorg. Elke 5 jaar schrijf je je opnieuw in. Staat jouw beroep niet in deze lijst? Dan is er geen BIG-procedure voor."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  contact: big
+  link: "https://ondernemersplein.overheid.nl/wetten-en-regels/inschrijven-in-het-big-register/"
+  source: "https://ondernemersplein.overheid.nl/wetten-en-regels/inschrijven-in-het-big-register/"
+  last_checked: '2026-12-19'
+  verified: true
 - id: big-wizard
   order: 1
   text:
