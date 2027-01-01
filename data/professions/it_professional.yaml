@@ -52,19 +52,6 @@ steps:
   last_checked: '2026-11-28'
   verified: false
   verify_note: "UNHCR lists these for people with a residence permit. Whether they accept people in the procedure: check per organisation."
-- id: it-freelance
-  order: 2
-  text:
-    en: "Freelance IT work is possible after 6 months in the procedure. You register with KvK, and each client must apply for a work permit (TWV) for you. In practice that's hard."
-    nl: "Freelance IT-werk kan na 6 maanden in de procedure. Je schrijft je in bij de KvK, en elke opdrachtgever moet een TWV voor je aanvragen. In de praktijk is dat lastig."
-    ar: ""
-    ti: ""
-    so: ""
-  stages:
-  - procedure_6m_plus
-  source: "https://www.uwv.nl/nl/werkvergunning/asielzoeker"
-  last_checked: '2026-11-28'
-  verified: true
 alternatives:
 - it_helpdesk
 interim:
