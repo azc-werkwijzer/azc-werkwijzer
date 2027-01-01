@@ -71,9 +71,6 @@ steps:
     so: ""
   stages:
   - all
-  links:
-  - "https://ondernemersplein.overheid.nl/bedrijf-starten/starten-als-zzper/stappenplan-starten-met-een-schoonheidssalon/"
-  - "https://www.kvk.nl/starten/een-eigen-schoonheidssalon-beginnen/"
   source: "https://ondernemersplein.overheid.nl/bedrijf-starten/starten-als-zzper/stappenplan-starten-met-een-schoonheidssalon/"
   last_checked: '2026-11-30'
   verified: true
