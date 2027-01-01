@@ -127,8 +127,16 @@ steps:
   stages:
   - statushouder
   contact: big
-  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/processing-time-and-costs"
-  last_checked: '2026-11-28'
+  cost:
+    amount_eur: 102.86
+    note:
+      en: "Per application, since 1 January 2027. BIG registration itself costs EUR 124.46."
+      nl: "Per aanvraag, sinds 1 januari 2027. De BIG-registratie zelf kost 124,46 euro."
+      ar: ""
+      ti: ""
+      so: ""
+  source: "https://www.bigregister.nl/actueel/nieuws/2026/11/3/tariefverhogingen"
+  last_checked: '2027-01-01'
   verified: false
   verify_note: "Applying online needs DigiD, so a BSN. Whether people still in the asylum procedure can apply is unknown. Ask COA or BIG."
 - id: nurse-bi-test
@@ -142,8 +150,16 @@ steps:
     so: ""
   stages:
   - statushouder
+  cost:
+    amount_eur: 450
+    note:
+      en: "Since 1 January 2027"
+      nl: "Sinds 1 januari 2027"
+      ar: ""
+      ti: ""
+      so: ""
   source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/tests"
-  last_checked: '2026-11-30'
+  last_checked: '2027-01-01'
   verified: true
 alternatives:
 - care_worker

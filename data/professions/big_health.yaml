@@ -132,34 +132,35 @@ steps:
   - statushouder
   contact: big
   cost:
-    amount_eur: 0
+    amount_eur: 102.86
     note:
-      en: "Free now, EUR 102.86 from 1 January 2027"
-      nl: "Nu gratis, 102,86 euro vanaf 1 januari 2027"
+      en: "Per application, since 1 January 2027. BIG registration itself costs EUR 124.46."
+      nl: "Per aanvraag, sinds 1 januari 2027. De BIG-registratie zelf kost 124,46 euro."
       ar: ""
       ti: ""
       so: ""
-  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/processing-time-and-costs"
-  last_checked: '2026-11-28'
+  source: "https://www.bigregister.nl/actueel/nieuws/2026/11/3/tariefverhogingen"
+  last_checked: '2027-01-01'
   verified: false
   verify_note: "Applying online needs DigiD, so a BSN. Whether people still in the asylum procedure can apply is unknown. Ask COA or BIG."
 - id: big-bi-test
   order: 5
   text:
-    en: "Doctors and dentists: pass the AKV test, then the professional test (BI-toets): a written part and a skills test. Dentists take it at ACTA Amsterdam and get one attempt. Fees for next year: doctors EUR 5,371.50, dentists EUR 2,733.25. On 30 November 2026 BIG said the BI-test for doctors is full for this year, with no new date yet."
-    nl: "Artsen en tandartsen: haal de AKV-toets en daarna de beroepsinhoudelijke toets (BI-toets): een schriftelijk deel en een vaardigheidstoets. Tandartsen doen die bij ACTA in Amsterdam en hebben één poging. Kosten voor volgend jaar: artsen 5.371,50 euro, tandartsen 2.733,25 euro. Op 30 november 2026 meldde BIG dat de BI-toets voor artsen dit jaar vol is, zonder nieuwe datum."
+    en: "Doctors and dentists: pass the professional test (BI-toets): a written part and a skills test. Dentists take it at ACTA Amsterdam and get one attempt. Until 1 March 2027 the test costs EUR 1,700 for doctors and EUR 1,500 for dentists. From 1 March 2027 it costs EUR 5,371.50 for doctors and EUR 2,733.25 for dentists. On 1 January 2027 BIG's website still said the test for doctors is full, with no new date."
+    nl: "Artsen en tandartsen: haal de beroepsinhoudelijke toets (BI-toets): een schriftelijk deel en een vaardigheidstoets. Tandartsen doen die bij ACTA in Amsterdam en hebben één poging. Tot 1 maart 2027 kost de toets 1.700 euro voor artsen en 1.500 euro voor tandartsen. Vanaf 1 maart 2027 is dat 5.371,50 euro voor artsen en 2.733,25 euro voor tandartsen. Op 1 januari 2027 stond op de site van BIG nog dat de toets voor artsen vol is, zonder nieuwe datum."
     ar: ""
     ti: ""
     so: ""
   stages:
   - statushouder
+  link: "https://www.bigregister.nl/actueel/nieuws/2026/11/3/tariefverhogingen"
   source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/tests"
-  last_checked: '2026-11-30'
+  last_checked: '2027-01-01'
   verified: false
-  verify_note: "BIG says these fees are for next year's exams and may change. Another BIG page shows EUR 1,500 for dentists. The AKV test costs EUR 530."
+  verify_note: "Fees and the date of 1 March 2027 are confirmed (Staatscourant 2026, 39072). When doctors can take the test again is unknown."
 alternatives:
 - dental_assistant
 interim:
 - volunteer_health
 - volunteer_interpreting
-review_due: '2026-12-31'
+review_due: '2027-03-01'
