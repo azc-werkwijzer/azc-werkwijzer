@@ -44,7 +44,7 @@ summary:
   so: ""
 language:
   dutch_legal_minimum: "B2+ for dentists; other professions: see BIG's language page"
-  legal_source: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+  legal_source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/dutch-language-proficiency"
   dutch_in_practice:
     en: ""
     nl: ""
@@ -108,7 +108,7 @@ steps:
     so: ""
   stages:
   - all
-  link: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+  link: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/dutch-language-proficiency"
   cost:
     amount_eur: 145
     note:

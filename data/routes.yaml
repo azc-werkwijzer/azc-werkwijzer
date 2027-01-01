@@ -18,6 +18,19 @@
     ti: ""
     so: ""
   steps:
+  - id: think-first
+    order: 0
+    text:
+      en: "Think carefully before you start. You have to keep your own records and pay your own tax. With a sole proprietorship (eenmanszaak), you are personally liable for debts. Ask for help before you register with KvK."
+      nl: "Denk goed na voordat je begint. Je moet zelf je administratie bijhouden en zelf belasting betalen. Bij een eenmanszaak ben je zelf aansprakelijk voor schulden. Vraag hulp voordat je je inschrijft bij de KvK."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - all
+    source: "https://www.kvk.nl/en/starting/how-to-start-your-own-business-as-a-statushouder/"
+    last_checked: '2027-01-01'
+    verified: true
   - id: prepare
     order: 1
     text:
@@ -114,6 +127,38 @@
     link: "https://business.gov.nl"
     source: "https://business.gov.nl/regulations/professional-qualifications/"
     last_checked: '2026-11-28'
+    verified: true
+  - id: vat
+    order: 8
+    text:
+      en: "You usually file a VAT (btw) return every quarter, even if you earned nothing. If you don't, you can get a tax assessment and a fine. Is your turnover no more than EUR 20,000 a year? Then you can register for the small businesses scheme (KOR). You then usually don't file VAT returns, but you can't reclaim VAT on your costs either."
+      nl: "Meestal doe je elk kwartaal btw-aangifte, ook als je niets hebt verdiend. Doe je dat niet, dan kun je een aanslag en een boete krijgen. Is je omzet niet hoger dan 20.000 euro per jaar? Dan kun je je aanmelden voor de kleineondernemersregeling (KOR). Je doet dan meestal geen btw-aangifte, maar je krijgt ook geen btw terug over je kosten."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - procedure_6m_plus
+    - statushouder
+    links:
+    - "https://www.kvk.nl/geldzaken/aangifte-omzetbelasting-voor-ondernemers"
+    - "https://www.belastingdienst.nl/kleineondernemersregeling"
+    source: "https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/geen-omzet-toch-btw-aangifte-doen"
+    last_checked: '2027-01-01'
+    verified: true
+  - id: coa-contribution
+    order: 9
+    text:
+      en: "Do you live in COA housing and earn money? Then you pay a contribution. Tell COA about your income on time. If you are late, you will have to pay afterwards and can end up in debt."
+      nl: "Woon je bij het COA en verdien je geld? Dan betaal je een eigen bijdrage. Geef je inkomsten op tijd door aan het COA. Doe je dat te laat, dan moet je later alsnog betalen en kun je schulden krijgen."
+      ar: ""
+      ti: ""
+      so: ""
+    stages:
+    - procedure_6m_plus
+    - statushouder
+    contact: coa
+    source: "https://www.divosa.nl/publicaties/handreiking-financieel-ontzorgen-en-financiele-zelfredzaamheid/gesprek-over-financiele-zelfredzaamheid/financien-de-opvang"
+    last_checked: '2027-01-01'
     verified: true
 - id: no_diploma
   name:
@@ -227,18 +272,18 @@
   - id: dutch
     order: 2
     text:
-      en: "Start learning Dutch now: it takes the longest. For example, BIG asks Dutch B2 for nurses and B2+ for dentists, and DUO asks B2 for primary school teachers."
-      nl: "Begin nu met Nederlands leren: dat duurt het langst. BIG vraagt bijvoorbeeld B2 voor verpleegkundigen en B2+ voor tandartsen, en DUO vraagt B2 voor leraren in het basisonderwijs."
+      en: "Start learning Dutch now: it takes the longest. For example, BIG asks Dutch B1 for nurses (mbo level) and B2+ for dentists, and DUO asks B2 for primary school teachers."
+      nl: "Begin nu met Nederlands leren: dat duurt het langst. BIG vraagt bijvoorbeeld B1 voor verpleegkundigen (mbo-niveau) en B2+ voor tandartsen, en DUO vraagt B2 voor leraren in het basisonderwijs."
       ar: ""
       ti: ""
       so: ""
     stages:
     - all
     links:
-    - "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+    - "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/dutch-language-proficiency"
     - "https://duo.nl/particulier/buitenlands-diploma-in-nederland/werken-als-leraar.jsp"
-    source: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
-    last_checked: '2026-11-30'
+    source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/dutch-language-proficiency"
+    last_checked: '2027-01-01'
     verified: true
   - id: idw
     order: 3

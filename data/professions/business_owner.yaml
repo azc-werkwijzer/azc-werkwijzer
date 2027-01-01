@@ -4,9 +4,11 @@
 
 id: business_owner
 route: self_employed
+# The diploma makes no difference to this plan, so the website skips that question.
+ask_diploma: false
 name:
-  en: Business owner
-  nl: Ondernemer
+  en: "Business owner (own business or self-employed)"
+  nl: "Ondernemer (eigen bedrijf of zzp)"
   ar: ""
   ti: ""
   so: ""

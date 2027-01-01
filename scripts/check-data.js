@@ -130,6 +130,8 @@ function checkSteps(file, steps) {
     else s.stages.forEach((st) => { if (st !== "all" && !stageIds.has(st)) err(file, `${w}: unknown stage "${st}"`); });
     if (s.contact && !contactIds.has(s.contact)) err(file, `${w}: unknown contact "${s.contact}"`);
     if (s.routes !== undefined && (!Array.isArray(s.routes) || s.routes.some((r) => !ROUTES.includes(r)))) err(file, `${w}: "routes" should be a list of route ids (${ROUTES.join(", ")})`);
+    if (s.diploma !== undefined && (!Array.isArray(s.diploma) || s.diploma.some((d) => !["yes", "lost", "never"].includes(d)))) err(file, `${w}: "diploma" should be a list of "yes", "lost" or "never", in quotes`);
+    if (s.first !== undefined && typeof s.first !== "boolean") err(file, `${w}: "first" should be true or false`);
     if (s.cost) {
       if (typeof s.cost.amount_eur !== "number") err(file, `${w}: cost amount_eur should be a number, like 148.83`);
       if (s.cost.note) checkText(file, w + " cost note", s.cost.note);

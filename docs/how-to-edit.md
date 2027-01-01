@@ -73,9 +73,19 @@ When you have checked the whole site, change `site_last_checked` at the top of `
 
 Extra dates to check: 1 January (BIG fees change on 1 January 2027), and whenever the rules on asylum seekers and work change.
 
-## A step for one route only
+## Steps that only some visitors see
 
-A profession step with `routes: [self_employed]` only shows when the visitor is on that route. `it_professional.yaml` uses this to show the IDW diploma evaluation to IT people who start their own business (the unregulated route already has an IDW step).
+A profession step can have these extra lines:
+
+- `routes: [no_diploma]` shows the step only on that route.
+- `diploma: ["never"]` shows it only to people who answered "I don't have a diploma". The other answers are `"yes"` and `"lost"`. Keep the quotes.
+- `first: true` puts the step before the general steps of the route.
+
+`nurse.yaml` uses these for people without a nursing diploma. Its line `skip_route_steps_no_diploma: [idw, translate, apply]` hides the general steps about a foreign diploma for them.
+
+## Own business
+
+Only people who choose "Business owner" in the list of professions get the plan for their own business. Everyone else gets a plan for paid employment.
 
 ## Good to know: BSN and exceptions
 

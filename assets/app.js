@@ -151,9 +151,8 @@
     if (a.sit === "procedure" && !a.months) return "months";
     if (a.sit === "procedure" && !a.nw) return "no_work_group";
     if (!a.p) return "profession";
-    if (!(prof && prof.route === "self_employed") && !a.biz) return "business";
     if (!a.dip && !(prof && prof.ask_diploma === false)) return "diploma";
-    if (!prof && a.biz !== "yes" && a.dip !== "lost") {
+    if (!prof && a.dip !== "lost") {
       if (!a.reg) return "regulated";
       if (a.dip === "yes" && a.reg !== "yes" && !a.voc) return "vocational";
     }
@@ -172,7 +171,7 @@
 
   function routeId() {
     var a = answers, prof = profession();
-    if (a.biz === "yes" || (prof && prof.route === "self_employed")) return "self_employed";
+    if (prof && prof.route === "self_employed") return "self_employed";
     if (a.dip === "lost") return "no_diploma";
     if (prof) return prof.route;
     if (a.reg === "yes") return "regulated";
@@ -181,7 +180,7 @@
   }
 
   function questionCount() {
-    return ["sit", "months", "nw", "p", "biz", "dip", "reg", "voc"].filter(function (k) { return answers[k]; }).length + 1;
+    return ["sit", "months", "nw", "p", "dip", "reg", "voc"].filter(function (k) { return answers[k]; }).length + 1;
   }
 
   function choice(labelKey, key, value) {
@@ -199,8 +198,6 @@
     } else if (q === "no_work_group") {
       items = [uiEl("h1", "q_no_work_group"), uiEl("p", "q_no_work_group_help", { "class": "muted" })]
         .concat(yesNo("nw"), [choice("dont_know", "nw", "unknown")]);
-    } else if (q === "business") {
-      items = [uiEl("h1", "q_business")].concat(yesNo("biz"));
     } else if (q === "diploma") {
       items = [uiEl("h1", "q_diploma"), choice("yes", "dip", "yes"), choice("a_diploma_lost", "dip", "lost"), choice("a_diploma_never", "dip", "never")];
     } else if (q === "regulated") {
@@ -354,6 +351,8 @@
     function addContact(id) { if (id && DATA.contacts[id] && contactIds.indexOf(id) < 0) contactIds.push(id); }
 
     main.appendChild(uiEl("h1", "result_title"));
+    main.appendChild(uiEl("p", "go_together", { "class": "notice" }));
+    if (rid === "self_employed") main.appendChild(uiEl("p", "employment_first", { "class": "notice" }));
 
     // Situation
     main.appendChild(uiEl("h2", "your_situation"));
@@ -402,12 +401,16 @@
     }
 
     // Steps
-    // A profession step with "routes" only shows on those routes.
-    var profSteps = prof ? (prof.steps || []).filter(function (s) { return !s.routes || s.routes.indexOf(rid) >= 0; }) : [];
-    var steps = (route.steps || []).slice().sort(byOrder).concat(profSteps.sort(byOrder));
+    // A profession step with "routes" only shows on those routes; with "diploma" only after
+    // those diploma answers (yes, lost, never); with "first: true" it comes before the route's steps.
+    var profSteps = (prof ? prof.steps || [] : []).filter(function (s) {
+      return (!s.routes || s.routes.indexOf(rid) >= 0) && (!s.diploma || s.diploma.indexOf(answers.dip) >= 0);
+    }).sort(byOrder);
+    var isFirst = function (s) { return s.first === true; };
+    var steps = profSteps.filter(isFirst).concat((route.steps || []).slice().sort(byOrder), profSteps.filter(function (s) { return !isFirst(s); }));
     // A known profession has already been looked up, so skip the "is it regulated?" check.
     if (prof) {
-      var skip = ["check-regulated"].concat(prof.skip_route_steps || []);
+      var skip = ["check-regulated"].concat(prof.skip_route_steps || [], answers.dip === "never" ? prof.skip_route_steps_no_diploma || [] : []);
       steps = steps.filter(function (s) { return skip.indexOf(s.id) === -1; });
     }
     var now = steps.filter(function (s) { return stageApplies(s.stages, sid); });

@@ -65,31 +65,6 @@ steps:
   source: "https://www.uwv.nl/nl/werkvergunning/asielzoeker"
   last_checked: '2026-11-28'
   verified: true
-- id: idw
-  order: 3
-  routes:
-  - self_employed
-  text:
-    en: "Want to work for an employer or for clients? Get your diploma evaluated by IDW. The result is advice, not a legal decision, but it helps them understand your level."
-    nl: "Wil je voor een werkgever of voor opdrachtgevers werken? Laat je diploma waarderen door IDW. Dat is een advies, geen juridische beslissing, maar het helpt hen je niveau te begrijpen."
-    ar: ""
-    ti: ""
-    so: ""
-  stages:
-  - all
-  contact: idw
-  cost:
-    amount_eur: 148.83
-    note:
-      en: Per diploma. Free once if you have a letter from DUO about inburgering (you get this after your residence permit).
-      nl: Per diploma. Eén keer gratis als je een brief van DUO over inburgering hebt (die krijg je na je verblijfsvergunning).
-      ar: ""
-      ti: ""
-      so: ""
-  source: "https://www.nederlandwereldwijd.nl/buitenlands-diploma-in-nederland/diplomawaardering-werk"
-  last_checked: '2026-12-19'
-  verified: false
-  verify_note: Whether people still in the asylum procedure can apply is not stated. Ask COA.
 alternatives:
 - it_helpdesk
 interim:

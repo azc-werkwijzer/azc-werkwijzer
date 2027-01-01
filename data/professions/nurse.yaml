@@ -16,16 +16,16 @@ also_known_as:
 - verpleger
 - midwife assistant
 regulated_by: big
-regulation_source: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+regulation_source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/dutch-language-proficiency"
 summary:
-  en: "Nurse (verpleegkundige) is a protected title. You need to be in the BIG register, and you need a Dutch B2 certificate."
-  nl: Verpleegkundige is een beschermde titel. Je moet in het BIG-register staan en je hebt een certificaat Nederlands op B2 nodig.
+  en: "Nurse (verpleegkundige) is a protected title. You need to be in the BIG register, and you need a Dutch B1 certificate (mbo level)."
+  nl: Verpleegkundige is een beschermde titel. Je moet in het BIG-register staan en je hebt een certificaat Nederlands op B1 nodig (mbo-niveau).
   ar: ""
   ti: ""
   so: ""
 language:
-  dutch_legal_minimum: B2
-  legal_source: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
+  dutch_legal_minimum: B1 (mbo)
+  legal_source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/dutch-language-proficiency"
   dutch_in_practice:
     en: ""
     nl: ""
@@ -34,8 +34,57 @@ language:
     so: ""
   english_ok: false
   verified: true
+# With "no diploma", the steps about a foreign diploma are hidden.
+skip_route_steps_no_diploma: [idw, translate, apply]
 steps:
+- id: nurse-no-diploma
+  order: -3
+  first: true
+  diploma: ["never"]
+  text:
+    en: "Without a diploma you can't work as a nurse yet. You first have to complete Dutch training, for example mbo level 4. That takes 3 to 4 years, and you need good Dutch before you start."
+    nl: "Zonder diploma kun je nog niet als verpleegkundige werken. Je moet eerst een Nederlandse opleiding doen, bijvoorbeeld mbo niveau 4. Die duurt 3 tot 4 jaar, en daarvoor moet je al goed Nederlands kennen."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://www.mboraad.nl/sites/default/files/2025-06/Aangepast%20Servicedocument-Verkorting%20opleiding%20mbo-verpleegkundige%20voor%20zij-instromers%20met%20en%20zonder%20ervaring%20in%20de%20zorgsector.pdf"
+  last_checked: '2027-01-01'
+  verified: true
+- id: nurse-no-diploma-entry
+  order: -2
+  first: true
+  diploma: ["never"]
+  text:
+    en: "For mbo level 4 you need earlier schooling, such as a vmbo diploma. If you don't have it, ask the school about an admission assessment (toelatingsonderzoek). The school decides."
+    nl: "Voor mbo niveau 4 heb je een vooropleiding nodig, zoals een vmbo-diploma. Heb je die niet, vraag de school dan naar een toelatingsonderzoek. De school beslist."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://mborijnland.nl/wp-content/uploads/CvB26-0390-Toelatingsbeleid-2026-2027-voor-studenten-aanmelders-ouders-decanen.pdf"
+  last_checked: '2027-01-01'
+  verified: false
+  verify_note: "Based on the admission rules of one school (mboRijnland). Other schools may do this differently."
+- id: nurse-no-diploma-care
+  order: -1
+  first: true
+  diploma: ["never"]
+  text:
+    en: "Want to work in care sooner? Look at care worker. You don't need BIG registration for that."
+    nl: "Wil je sneller in de zorg werken? Kijk dan bij zorgmedewerker. Daarvoor is geen BIG-registratie nodig."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://ondernemersplein.overheid.nl/wetten-en-regels/inschrijven-in-het-big-register/"
+  last_checked: '2027-01-01'
+  verified: true
 - id: nurse-wizard
+  diploma: ["yes", "lost"]
   order: 1
   text:
     en: "Use the BIG advice wizard to find out which procedure applies to you, and sign up for a BIG information meeting."
@@ -51,20 +100,23 @@ steps:
   last_checked: '2026-11-30'
   verified: true
 - id: nurse-language
+  diploma: ["yes", "lost"]
   order: 2
   text:
-    en: "Get a Dutch certificate at level B2 (for nursing at mbo level). Check BIG's language page for which exams count."
-    nl: Haal een certificaat Nederlands op niveau B2 (voor verpleegkunde op mbo-niveau). Kijk op de taalpagina van BIG welke examens tellen.
+    en: "Get a Dutch certificate at level B1 (State Exam Nt2), for nursing at mbo level. You also have to show that you can read English. Check BIG's language page to see what counts."
+    nl: "Haal een certificaat Nederlands op niveau B1 (Staatsexamen Nt2), voor verpleegkunde op mbo-niveau. Je moet ook laten zien dat je Engels kunt lezen. Kijk op de taalpagina van BIG wat telt."
     ar: ""
     ti: ""
     so: ""
   stages:
   - all
-  link: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
-  source: "https://english.bigregister.nl/foreign-diploma/procedures/language-proficiency"
-  last_checked: '2026-11-30'
+  links:
+  - "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/dutch-language-proficiency"
+  source: "https://english.bigregister.nl/foreign-diploma/procedures/certificate-of-competence/dutch-language-proficiency"
+  last_checked: '2027-01-01'
   verified: true
 - id: nurse-apply
+  diploma: ["yes", "lost"]
   order: 3
   text:
     en: "Collect your documents (diploma, course list, proof that you were allowed to work in your profession, sworn translations) and apply online via mijn.bigregister.nl."
@@ -80,6 +132,7 @@ steps:
   verified: false
   verify_note: "Applying online needs DigiD, so a BSN. Whether people still in the asylum procedure can apply is unknown. Ask COA or BIG."
 - id: nurse-bi-test
+  diploma: ["yes", "lost"]
   order: 4
   text:
     en: Nurses also take a professional test (BI-toets) as part of the procedure.

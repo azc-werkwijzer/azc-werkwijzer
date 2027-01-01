@@ -21,11 +21,11 @@
   source: "mycoa.nl (Betaald werken) and UWV factsheet 'Werkvergunningen voor asielzoekers', shared by the project's COA contact"
   last_checked: '2026-12-19'
   verified: true
-- id: bsn_who_invites
+- id: bsn_when
   section: bsn
   text:
-    en: "You get a BSN when you are registered in the BRP (the Personal Records Database). COA can't make this appointment for you. The BRP-straat decides who is invited, partly using information from the IND. The IND must have established your identity first."
-    nl: "Je krijgt een BSN als je bent ingeschreven in de BRP (Basisregistratie Personen). Het COA kan deze afspraak niet voor je maken. De BRP-straat bepaalt wie wordt uitgenodigd, onder andere met informatie van de IND. De IND moet eerst je identiteit hebben vastgesteld."
+    en: "You get a BSN when you are registered in the BRP (Personal Records Database). No residence permit yet? Then you must have been in the Netherlands for 6 months and the IND must have established your identity. You are put on a waiting list. With a residence permit you get priority."
+    nl: "Je krijgt een BSN als je bent ingeschreven in de BRP (Basisregistratie Personen). Heb je nog geen verblijfsvergunning? Dan moet je 6 maanden in Nederland zijn en moet de IND je identiteit hebben vastgesteld. Je komt op een wachtlijst. Met een verblijfsvergunning krijg je voorrang."
     ar: ""
     ti: ""
     so: ""
@@ -34,39 +34,60 @@
   - procedure_6m_plus
   - procedure_no_work
   - statushouder
-  link: "https://www.mycoa.nl/nl/mijn-toekomst/basisregistratie-personen-brp"
-  source: "mycoa.nl (Basisregistratie Personen) and the project's COA contact"
-  last_checked: '2026-12-19'
+  links:
+  - "https://www.mycoa.nl/nl/mijn-toekomst/basisregistratie-personen-brp/het-burgerservicenummer-bsn"
+  source: "https://www.mycoa.nl/nl/mijn-toekomst/basisregistratie-personen-brp/inschrijven-in-de-brp"
+  last_checked: '2027-01-01'
   verified: true
-- id: bsn_priority
+- id: bsn_appointment
   section: bsn
   text:
-    en: "Found a job, but no BSN yet? Then you can get priority. Once UWV has confirmed it received your employer's TWV application, ask a COA staff member to request an urgent BSN appointment (spoedafspraak)."
-    nl: "Werk gevonden, maar nog geen BSN? Dan kun je voorrang krijgen. Zodra UWV de ontvangst van de TWV-aanvraag van je werkgever heeft bevestigd, vraag je een COA-medewerker om een spoedafspraak voor je BSN aan te vragen."
+    en: "You can't go to the municipality yourself the first time. COA sends you a message when it is your turn. Always go to the appointment: after 3 missed appointments you won't be invited again."
+    nl: "Je kunt de eerste keer niet zelf naar de gemeente. Het COA stuurt je een bericht als je aan de beurt bent. Ga altijd naar de afspraak: na 3 gemiste afspraken word je niet meer uitgenodigd."
     ar: ""
     ti: ""
     so: ""
   stages:
   - procedure_under_6m
   - procedure_6m_plus
-  contact: coa
-  source: "UWV factsheet 'Werkvergunningen voor asielzoekers', VluchtelingenWerk flyer 'Werkvergunning asielzoeker' (2025) and mycoa.nl, shared by the project's COA contact"
-  last_checked: '2026-12-19'
+  - procedure_no_work
+  - statushouder
+  source: "https://www.mycoa.nl/nl/mijn-toekomst/basisregistratie-personen-brp/inschrijven-in-de-brp"
+  last_checked: '2027-01-01'
   verified: true
-- id: bsn_priority_permit
+- id: bsn_bring
   section: bsn
   text:
-    en: "Do you have a residence permit and have you found work, but no BSN yet? Then you can get priority to register. Ask a COA staff member."
-    nl: "Heb je een verblijfsvergunning en heb je werk gevonden, maar nog geen BSN? Dan kun je voorrang krijgen om je in te schrijven. Vraag het aan een COA-medewerker."
+    en: "Bring your W-document, passport or residence document, the invitation letter from COA and, if you have them, your birth and marriage certificates. Your whole family must be there."
+    nl: "Neem mee: je W-document, paspoort of verblijfsdocument, de uitnodigingsbrief van het COA en, als je die hebt, je geboorteakte en huwelijksakte. Je hele gezin moet erbij zijn."
     ar: ""
     ti: ""
     so: ""
   stages:
+  - procedure_under_6m
+  - procedure_6m_plus
+  - procedure_no_work
+  - statushouder
+  source: "https://www.mycoa.nl/nl/mijn-toekomst/basisregistratie-personen-brp/inschrijven-in-de-brp"
+  last_checked: '2027-01-01'
+  verified: true
+- id: bsn_faster
+  section: bsn
+  text:
+    en: "Found a job? Then you can get priority. If you are still in the procedure, your employer must have applied for a TWV first. Take a copy of your employment contract to your contact person at COA and ask for an urgent request (spoedaanvraag)."
+    nl: "Heb je werk gevonden? Dan kun je voorrang krijgen. Zit je nog in de procedure, dan moet je werkgever eerst een TWV hebben aangevraagd. Ga met een kopie van je arbeidscontract naar je contactpersoon bij het COA en vraag om een spoedaanvraag."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - procedure_under_6m
+  - procedure_6m_plus
   - statushouder
   contact: coa
-  link: "https://www.mycoa.nl/nl/mijn-toekomst/basisregistratie-personen-brp"
-  source: "mycoa.nl (Basisregistratie Personen), quoted by the project's COA contact"
-  last_checked: '2026-12-19'
+  links:
+  - "https://www.mycoa.nl/nl/mijn-toekomst/basisregistratie-personen-brp/het-burgerservicenummer-bsn"
+  source: "https://www.mycoa.nl/nl/mijn-toekomst/basisregistratie-personen-brp/inschrijven-in-de-brp"
+  last_checked: '2027-01-01'
   verified: true
 - id: dublin_before_june
   section: work_rules
