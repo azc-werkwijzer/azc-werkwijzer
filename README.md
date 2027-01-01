@@ -8,7 +8,7 @@ Languages: English, Dutch, Arabic, Tigrinya and Somali. Arabic, Tigrinya and Som
 
 ## How it works
 
-- **Four questions, five routes.** After the asylum-stage questions, the visitor picks a profession and answers up to four yes/no questions. These sort everyone into one of five routes: self-employed, no diploma, regulated, vocational or unregulated.
+- **A few questions, five routes.** After the asylum-stage questions, the visitor picks a profession and answers up to three questions about their diploma and profession. These sort everyone into one of five routes: self-employed (only for "Business owner"; everyone else gets a plan for paid employment), no diploma, regulated, vocational or unregulated.
 - **Everything comes from the data files** in [`data/`](data). Change a fact once and every page that uses it is updated.
 - **Every fact shows its source and the date it was last checked.** Anything not yet confirmed is shown with a warning.
 - **No server, no cost.** It's a plain website on GitHub Pages. Everything runs in the visitor's browser and nothing is saved or sent.

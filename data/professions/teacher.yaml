@@ -46,7 +46,40 @@ language:
     so: ""
   english_ok: false
   verified: true
+# The first step below already covers Dutch, so the general step is hidden.
+skip_route_steps: [dutch]
 steps:
+- id: teacher-dutch
+  order: -2
+  first: true
+  text:
+    en: "Without good Dutch you usually can't teach. For primary and special education, B2 is required if your diploma is from outside the EEA (EU, Norway, Iceland, Liechtenstein) or Switzerland. For secondary school and mbo, DUO doesn't name a level, but expect to need at least B1 to B2 (practical advice, not an official requirement). So start Dutch lessons now."
+    nl: "Zonder goed Nederlands kun je meestal niet voor de klas. Voor het basisonderwijs en speciaal onderwijs is B2 verplicht als je diploma van buiten de EER (EU, Noorwegen, IJsland, Liechtenstein) of Zwitserland komt. Voor het voortgezet onderwijs en mbo noemt DUO geen niveau, maar reken op minstens B1 tot B2 (praktijkadvies, geen officiële eis). Begin dus nu met Nederlandse les."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - all
+  source: "https://duo.nl/particulier/buitenlands-diploma-in-nederland/werken-als-leraar.jsp"
+  last_checked: '2027-01-01'
+  verified: false
+  verify_note: "B1 to B2 for secondary school and mbo is practical advice from a municipality. DUO and Rijksoverheid do not state a level."
+- id: teacher-first-job
+  order: -1
+  first: true
+  text:
+    en: "Is your Dutch not good enough yet? Work as a teaching assistant or volunteer to help with homework. That way you get to know the language and Dutch schools."
+    nl: "Is je Nederlands nog niet goed genoeg? Werk als onderwijsassistent of help als vrijwilliger bij huiswerk. Zo leer je de taal en de Nederlandse school kennen."
+    ar: ""
+    ti: ""
+    so: ""
+  stages:
+  - procedure_6m_plus
+  - statushouder
+  source: ""
+  last_checked: '2027-01-01'
+  verified: false
+  verify_note: "Practical advice, not from an official source."
 - id: teacher-check
   order: 1
   text:
@@ -115,20 +148,6 @@ steps:
   source: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/werken-in-het-onderwijs/hoe-word-ik-docent-in-het-hoger-onderwijs"
   last_checked: '2026-11-30'
   verified: true
-- id: teacher-dutch
-  order: 6
-  text:
-    en: "Start Dutch lessons now. For secondary school and mbo DUO doesn't state a level, but you will teach in Dutch."
-    nl: "Begin nu met Nederlandse les. Voor het voortgezet onderwijs en mbo noemt DUO geen niveau, maar je geeft les in het Nederlands."
-    ar: ""
-    ti: ""
-    so: ""
-  stages:
-  - all
-  source: "https://duo.nl/particulier/buitenlands-diploma-in-nederland/werken-als-leraar.jsp"
-  last_checked: '2026-11-28'
-  verified: false
-  verify_note: Exact Dutch level for secondary school and mbo is not stated by DUO or Rijksoverheid.
 - id: teacher-documents
   order: 7
   text:

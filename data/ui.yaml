@@ -169,12 +169,6 @@ a_not_listed:
   ar: ""
   ti: ""
   so: ""
-q_business:
-  en: "Do you want to start your own business?"
-  nl: "Wil je een eigen bedrijf beginnen?"
-  ar: ""
-  ti: ""
-  so: ""
 q_diploma:
   en: "Do you have a diploma?"
   nl: "Heb je een diploma?"
@@ -228,6 +222,18 @@ q_vocational:
 result_title:
   en: "Your plan"
   nl: "Jouw plan"
+  ar: ""
+  ti: ""
+  so: ""
+go_together:
+  en: "Go through this plan together with someone from COA or VluchtelingenWerk. That way you can be sure you understand everything."
+  nl: "Loop dit plan samen door met iemand van het COA of VluchtelingenWerk. Zo weet je zeker dat je alles goed begrijpt."
+  ar: ""
+  ti: ""
+  so: ""
+employment_first:
+  en: "Most people start as an employee. That is usually the simplest way: your employer handles the tax on your wages and, if you need one, your work permit (TWV). You can still start your own business later."
+  nl: "De meeste mensen beginnen in loondienst. Dat is meestal het eenvoudigst: je werkgever regelt de belasting over je loon en, als die nodig is, je werkvergunning (TWV). Een eigen bedrijf kan later ook nog."
   ar: ""
   ti: ""
   so: ""
